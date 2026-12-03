@@ -1,0 +1,507 @@
+iso3,source,year,value,note,y,age
+AFG,utility_saidi,2018,615.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),6.421622267806518,6
+ALB,utility_saidi,2018,87.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.468204330914934,6
+DZA,utility_saidi,2018,5.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.6486586255873816,6
+AGO,utility_saidi,2018,5.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.6486586255873816,6
+ATG,utility_saidi,2018,6.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.8718021769015913,6
+ARG,utility_saidi,2018,4.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.5040773967762742,6
+ARM,utility_saidi,2018,3.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.33500106673234,6
+AUS,utility_saidi,2018,1.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.26236426446749106,6
+AUT,utility_saidi,2018,0.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.35667494393873245,6
+AZE,utility_saidi,2018,1.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.0,6
+BHS,utility_saidi,2018,6.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.9315214116032138,6
+BHR,utility_saidi,2018,0.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.35667494393873245,6
+BRB,utility_saidi,2018,5.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.6094379124341003,6
+BLR,utility_saidi,2018,0.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.2039728043259361,6
+BEL,utility_saidi,2018,0.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.916290731874155,6
+BLZ,utility_saidi,2018,43.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.7773481021015445,6
+BTN,utility_saidi,2018,11.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.3978952727983707,6
+BOL,utility_saidi,2018,6.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.8718021769015913,6
+BIH,utility_saidi,2018,2.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.8329091229351039,6
+BRA,utility_saidi,2018,12.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.533696813957432,6
+BRN,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+BGR,utility_saidi,2018,5.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.6094379124341003,6
+BDI,utility_saidi,2018,660.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),6.492239835020471,6
+CPV,utility_saidi,2018,24.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.1945831322991562,6
+KHM,utility_saidi,2018,22.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.126760535960395,6
+CAN,utility_saidi,2018,0.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.10536051565782628,6
+CHL,utility_saidi,2018,3.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.2237754316221157,6
+CHN,utility_saidi,2018,1.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.3364722366212129,6
+COL,utility_saidi,2018,6.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.840549633397487,6
+CRI,utility_saidi,2018,0.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-2.995732273553991,6
+CIV,utility_saidi,2018,15.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.70805020110221,6
+HRV,utility_saidi,2018,5.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.6094379124341003,6
+CYP,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+CZE,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+DNK,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+DMA,utility_saidi,2018,0.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.2231435513142097,6
+DOM,utility_saidi,2018,7.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.066862759472976,6
+ECU,utility_saidi,2018,2.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.7419373447293773,6
+EGY,utility_saidi,2018,2.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.9932517730102834,6
+SLV,utility_saidi,2018,14.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.6741486494265287,6
+EST,utility_saidi,2018,0.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.10536051565782628,6
+SWZ,utility_saidi,2018,69.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.23410650459726,6
+FJI,utility_saidi,2018,6.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.9315214116032138,6
+FIN,utility_saidi,2018,0.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-2.995732273553991,6
+FRA,utility_saidi,2018,0.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.6094379124341003,6
+GEO,utility_saidi,2018,11.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.4336133554004498,6
+DEU,utility_saidi,2018,0.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.6094379124341003,6
+GHA,utility_saidi,2018,129.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.86599480426999,6
+GRC,utility_saidi,2018,2.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.7884573603642703,6
+GRD,utility_saidi,2018,5.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.62924053973028,6
+GTM,utility_saidi,2018,3.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.2809338454620642,6
+GUY,utility_saidi,2018,100.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.605170185988092,6
+HND,utility_saidi,2018,50.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.912023005428146,6
+HKG,utility_saidi,2018,0.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.916290731874155,6
+HUN,utility_saidi,2018,2.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.0647107369924282,6
+ISL,utility_saidi,2018,0.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.5108256237659907,6
+IND,utility_saidi,2018,18.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.9391619220655967,6
+IDN,utility_saidi,2018,4.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.5040773967762742,6
+IRN,utility_saidi,2018,5.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.6486586255873816,6
+IRQ,utility_saidi,2018,2352.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),7.763021309018518,6
+IRL,utility_saidi,2018,0.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.2039728043259361,6
+ISR,utility_saidi,2018,1.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.5306282510621704,6
+ITA,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+JAM,utility_saidi,2018,46.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.832979798087693,6
+JPN,utility_saidi,2018,0.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-2.3025850929940455,6
+JOR,utility_saidi,2018,2.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.7884573603642703,6
+KAZ,utility_saidi,2018,0.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.2231435513142097,6
+KEN,utility_saidi,2018,80.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.393213824064446,6
+KOR,utility_saidi,2018,0.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-2.3025850929940455,6
+KWT,utility_saidi,2018,0.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-2.3025850929940455,6
+LAO,utility_saidi,2018,8.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.163323025660538,6
+LVA,utility_saidi,2018,1.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.09531017980432493,6
+LBR,utility_saidi,2018,85.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.446174454497633,6
+LBY,utility_saidi,2018,1715.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),7.447459862298504,6
+LTU,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+LUX,utility_saidi,2018,0.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.2039728043259361,6
+MYS,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+MDV,utility_saidi,2018,353.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),5.8667513029343406,6
+MLI,utility_saidi,2018,168.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),5.123963979403259,6
+MLT,utility_saidi,2018,2.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.6931471805599453,6
+MHL,utility_saidi,2018,120.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.787491742782046,6
+MUS,utility_saidi,2018,1.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.47000362924573563,6
+MEX,utility_saidi,2018,0.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.35667494393873245,6
+MDA,utility_saidi,2018,1.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.1823215567939546,6
+MNG,utility_saidi,2018,81.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.394449154672439,6
+MNE,utility_saidi,2018,27.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.299533727885655,6
+MAR,utility_saidi,2018,0.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.5108256237659907,6
+MMR,utility_saidi,2018,22.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.091042453358316,6
+NAM,utility_saidi,2018,0.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.2231435513142097,6
+NLD,utility_saidi,2018,0.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.5108256237659907,6
+NZL,utility_saidi,2018,2.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.6931471805599453,6
+NIC,utility_saidi,2018,73.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.300002799195291,6
+NER,utility_saidi,2018,365.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),5.8998973535824915,6
+MKD,utility_saidi,2018,5.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.7227665977411035,6
+NOR,utility_saidi,2018,0.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.2231435513142097,6
+OMN,utility_saidi,2018,2.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.0296194171811581,6
+PLW,utility_saidi,2018,482.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),6.178566327074926,6
+PAN,utility_saidi,2018,0.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.10536051565782628,6
+PNG,utility_saidi,2018,136.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.912654885736052,6
+PRY,utility_saidi,2018,41.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.713572066704308,6
+PER,utility_saidi,2018,8.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.186051276738094,6
+PHL,utility_saidi,2018,4.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.5260563034950492,6
+POL,utility_saidi,2018,1.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.1823215567939546,6
+PRT,utility_saidi,2018,0.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.5108256237659907,6
+QAT,utility_saidi,2018,0.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.916290731874155,6
+ROU,utility_saidi,2018,2.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.9555114450274363,6
+RUS,utility_saidi,2018,0.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.2039728043259361,6
+WSM,utility_saidi,2018,25.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.2308043957334744,6
+SMR,utility_saidi,2018,0.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.2039728043259361,6
+SAU,utility_saidi,2018,1.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),0.6418538861723947,6
+SEN,utility_saidi,2018,95.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.558078578454241,6
+SRB,utility_saidi,2018,4.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.3862943611198906,6
+SYC,utility_saidi,2018,0.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.916290731874155,6
+SGP,utility_saidi,2018,0.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-2.995732273553991,6
+SVK,utility_saidi,2018,0.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.2231435513142097,6
+SVN,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+SLB,utility_saidi,2018,6.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.8870696490323797,6
+ESP,utility_saidi,2018,0.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.35667494393873245,6
+LKA,utility_saidi,2018,2.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.0296194171811581,6
+LCA,utility_saidi,2018,0.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.916290731874155,6
+SDN,utility_saidi,2018,58.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.070734696582967,6
+SWE,utility_saidi,2018,0.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.5108256237659907,6
+CHE,utility_saidi,2018,0.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.6094379124341003,6
+TZA,utility_saidi,2018,60.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),4.100989104940769,6
+THA,utility_saidi,2018,0.5,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.6931471805599453,6
+TON,utility_saidi,2018,18.8,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.9338568698359038,6
+TTO,utility_saidi,2018,6.7,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.9021075263969205,6
+TUN,utility_saidi,2018,3.1,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.1314021114911006,6
+TUR,utility_saidi,2018,20.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.995732273553991,6
+UGA,utility_saidi,2018,50.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.9160150266976834,6
+UKR,utility_saidi,2018,3.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.3609765531356006,6
+ARE,utility_saidi,2018,0.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.2039728043259361,6
+GBR,utility_saidi,2018,0.3,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.2039728043259361,6
+USA,utility_saidi,2018,0.9,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-0.10536051565782628,6
+URY,utility_saidi,2018,5.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.7227665977411035,6
+UZB,utility_saidi,2018,0.2,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),-1.6094379124341003,6
+VUT,utility_saidi,2018,6.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),1.791759469228055,6
+VNM,utility_saidi,2018,21.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),3.0633909220278057,6
+PSE,utility_saidi,2018,8.4,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),2.128231705849268,6
+ZMB,utility_saidi,2018,176.0,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),5.170483995038151,6
+ZWE,utility_saidi,2018,243.6,Doing Business 2020 (2018 data) via Ayaburi et al. (2020),5.495527535835742,6
+CHN,national_regulator_saidi,2024,6.71,"NEA/CEC 2024 power reliability indices as reported by Sina Finance, 28 Mar 2025",1.9035989509835904,0
+IDN,national_regulator_saidi,2024,5.337,"ESDM Directorate General of Electricity, Laporan Kinerja 2024, Tables 21 and 23",1.6746636973518076,0
+BRA,national_regulator_saidi,2025,9.3,Diario do Comercio and eixos reports of ANEEL 2025 continuity indicators,2.2300144001592104,0
+VNM,national_regulator_saidi,2025,3.8333333333333335,"EVN news, 29 Jan 2026: In 2025 EVN continues to improve power supply reliability",1.3437347467010947,0
+AFG,es_saidi_proxy,2014,524.4,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=11.5, h=3.8)",6.262254751889545,10
+ALB,es_saidi_proxy,2019,23.400000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.5, h=1.3)",3.152736022363656,5
+AGO,es_saidi_proxy,2010,761.4000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.7, h=13.5)",6.635158843948397,14
+ATG,es_saidi_proxy,2010,73.92,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.8, h=2.2)",4.302983427333428,14
+ARG,es_saidi_proxy,2017,49.92,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.8, h=5.2)",3.9104217240611723,7
+ARM,es_saidi_proxy,2020,87.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.5, h=2.9)",4.465908118654584,4
+AZE,es_saidi_proxy,2019,249.48000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.1, h=9.9)",5.519378751657922,5
+BHS,es_saidi_proxy,2010,39.6,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.2, h=1.5)",3.6788291182604347,14
+BGD,es_saidi_proxy,2022,377.28,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=26.2, h=1.2) [duration from previous survey]",5.932987617349006,2
+BRB,es_saidi_proxy,2010,23.76,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.1, h=1.8)",3.168003494494444,14
+BLR,es_saidi_proxy,2018,4.32,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=1.8)",1.463255402256019,6
+BEL,es_saidi_proxy,2020,4.800000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=2.0)",1.5686159179138455,4
+BLZ,es_saidi_proxy,2010,54.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.5, h=1.8)",3.9889840465642745,14
+BEN,es_saidi_proxy,2016,1243.2,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=28.0, h=3.7)",7.125443979613383,8
+BTN,es_saidi_proxy,2015,38.88,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.4, h=8.1)",3.6604799795922385,9
+BOL,es_saidi_proxy,2017,9.36,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.6, h=1.3)",2.2364452904895007,7
+BIH,es_saidi_proxy,2019,56.16000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.3, h=3.6)",4.028204759717556,5
+BWA,es_saidi_proxy,2010,132.84,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.1, h=2.7)",4.889145396508546,14
+BRA,es_saidi_proxy,2009,80.64000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.6, h=4.2)",4.3899948043230586,15
+BGR,es_saidi_proxy,2019,8.64,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.8, h=0.9)",2.1564025828159643,5
+BFA,es_saidi_proxy,2009,388.08000000000004,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=9.8, h=3.3)",5.961211503936961,15
+BDI,es_saidi_proxy,2014,956.1600000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=16.6, h=4.8)",6.862925263064343,10
+CPV,es_saidi_proxy,2009,353.28,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=3.2, h=9.2)",5.867260943648676,15
+KHM,es_saidi_proxy,2016,21.839999999999996,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.4, h=1.3)",3.083743150876704,8
+CMR,es_saidi_proxy,2016,793.4399999999998,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=7.6, h=8.7)",6.676377922740824,8
+CAF,es_saidi_proxy,2023,2750.7599999999998,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=28.3, h=8.1) [duration from previous survey]",7.919632516115585,1
+TCD,es_saidi_proxy,2018,459.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.5, h=8.5)",6.129050210060545,6
+CHL,es_saidi_proxy,2010,19.32,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.7, h=2.3)",2.961140828784372,14
+CHN,es_saidi_proxy,2012,6.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.1, h=5.0)",1.791759469228055,12
+COL,es_saidi_proxy,2017,26.879999999999995,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.8, h=2.8)",3.2913825156549485,7
+COD,es_saidi_proxy,2013,826.56,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=12.3, h=5.6)",6.717272509907476,11
+COG,es_saidi_proxy,2009,8760.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=21.5, h=34.3) [capped at 8760]",9.077951183930438,15
+CRI,es_saidi_proxy,2010,28.080000000000005,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.3, h=1.8)",3.3350575791576107,14
+CIV,es_saidi_proxy,2016,231.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=3.5, h=5.5)",5.442417710521793,8
+HRV,es_saidi_proxy,2019,4.5600000000000005,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=1.9)",1.5173226235262949,5
+CYP,es_saidi_proxy,2019,4.08,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=1.7)",1.4060969884160703,5
+CZE,es_saidi_proxy,2019,29.519999999999996,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.6, h=4.1)",3.3850679997322715,5
+DJI,es_saidi_proxy,2013,30.720000000000006,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.6, h=1.6)",3.4249139082794717,11
+DMA,es_saidi_proxy,2010,67.19999999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.8, h=2.0)",4.207673247529104,14
+DOM,es_saidi_proxy,2016,355.20000000000005,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=7.4, h=4.0)",5.872681011118015,8
+ECU,es_saidi_proxy,2017,14.399999999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.2, h=1.0)",2.667228206581955,7
+EGY,es_saidi_proxy,2020,8.64,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.8, h=0.9)",2.1564025828159643,4
+SLV,es_saidi_proxy,2023,23.04,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.2, h=1.6) [duration from previous survey]",3.1372318358276905,1
+ERI,es_saidi_proxy,2009,16.799999999999997,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.5, h=2.8)",2.821378886409213,15
+EST,es_saidi_proxy,2019,2.16,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.1, h=1.8)",0.7701082216960737,5
+SWZ,es_saidi_proxy,2016,164.28000000000003,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=3.7, h=3.7)",5.101572289088358,8
+ETH,es_saidi_proxy,2015,570.7199999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=8.2, h=5.8)",6.346898721610581,9
+FJI,es_saidi_proxy,2009,45.36,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.4, h=2.7)",3.8146306594194965,15
+GAB,es_saidi_proxy,2009,298.08,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.6, h=5.4)",5.697361906853279,15
+GMB,es_saidi_proxy,2018,1468.5600000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=21.1, h=5.8)",7.292037607822395,6
+GEO,es_saidi_proxy,2019,137.28000000000003,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.2, h=5.2)",4.922022635739652,5
+GHA,es_saidi_proxy,2013,786.24,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=8.4, h=7.8)",6.667262089332814,11
+GRC,es_saidi_proxy,2018,14.040000000000003,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.9, h=1.3)",2.6419103985976653,6
+GRD,es_saidi_proxy,2010,33.599999999999994,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.7, h=4.0)",3.5145260669691583,14
+GTM,es_saidi_proxy,2017,35.879999999999995,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.3, h=2.3)",3.5801800371905954,7
+GIN,es_saidi_proxy,2016,172.8,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.5, h=3.2)",5.152134856369956,8
+GNB,es_saidi_proxy,2006,1116.96,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=5.2, h=17.9)",7.018365988222091,18
+GUY,es_saidi_proxy,2010,295.79999999999995,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=8.5, h=2.9)",5.689683550276699,14
+HND,es_saidi_proxy,2016,123.83999999999997,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.4, h=4.3)",4.818990409841417,8
+HUN,es_saidi_proxy,2019,17.28,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.6, h=2.4)",2.8495497633759097,5
+IND,es_saidi_proxy,2022,31.200000000000003,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.3, h=2.0) [duration from previous survey]",3.4404180948154366,2
+IDN,es_saidi_proxy,2015,34.2,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.5, h=5.7)",3.5322256440685598,9
+IRQ,es_saidi_proxy,2022,8413.2,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=12.3, h=57.0) [duration from previous survey]",9.037557180000922,2
+ISR,es_saidi_proxy,2013,4.800000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.1, h=4.0)",1.5686159179138455,11
+ITA,es_saidi_proxy,2019,0.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.0, h=3.5)",-2.995732273553991,5
+JAM,es_saidi_proxy,2010,57.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.5, h=1.9)",4.04305126783455,14
+JOR,es_saidi_proxy,2019,9.120000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=3.8)",2.21046980408624,5
+KAZ,es_saidi_proxy,2019,18.6,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.5, h=3.1)",2.9231615807191558,5
+KEN,es_saidi_proxy,2018,264.48,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=3.8, h=5.8)",5.577765634072714,6
+KGZ,es_saidi_proxy,2019,49.67999999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.9, h=4.6)",3.905602437625223,5
+LAO,es_saidi_proxy,2018,5.280000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=2.2)",1.6639260977181702,6
+LVA,es_saidi_proxy,2019,4.32,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=1.8)",1.463255402256019,5
+LBN,es_saidi_proxy,2019,28.799999999999997,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.6, h=4.0)",3.3603753871419,5
+LSO,es_saidi_proxy,2016,174.24,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.2, h=6.6)",5.16043365918465,8
+LBR,es_saidi_proxy,2017,448.20000000000005,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.5, h=8.3)",6.105239561366827,7
+LTU,es_saidi_proxy,2019,11.52,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.3, h=3.2)",2.444084655267745,5
+LUX,es_saidi_proxy,2020,1.2000000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.1, h=1.0)",0.1823215567939548,4
+MDG,es_saidi_proxy,2022,143.64,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=6.3, h=1.9) [duration from previous survey]",4.967310169357882,2
+MWI,es_saidi_proxy,2014,345.71999999999997,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=6.7, h=4.3)",5.8456291988844375,10
+MYS,es_saidi_proxy,2019,18.240000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.4, h=3.8) [duration from previous survey]",2.9036169846461855,5
+MLI,es_saidi_proxy,2016,257.03999999999996,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.2, h=5.1)",5.549231714807603,8
+MLT,es_saidi_proxy,2019,6.959999999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=2.9)",1.940179474346328,5
+MRT,es_saidi_proxy,2014,165.35999999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=5.3, h=2.6)",5.108124915373513,10
+MUS,es_saidi_proxy,2009,46.08,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.2, h=3.2)",3.830379016387636,15
+MEX,es_saidi_proxy,2010,130.56,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.6, h=6.8)",4.871832891215797,14
+FSM,es_saidi_proxy,2009,120.96000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.8, h=2.1)",4.795459912431223,15
+MDA,es_saidi_proxy,2019,88.56,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.6, h=12.3)",4.4836802884003815,5
+MNG,es_saidi_proxy,2019,37.2,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.5, h=6.2)",3.616308761279101,5
+MNE,es_saidi_proxy,2019,18.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.6, h=2.5)",2.8903717578961645,5
+MAR,es_saidi_proxy,2019,56.519999999999996,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.3, h=15.7)",4.034594557816327,5
+MOZ,es_saidi_proxy,2018,103.68,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.6, h=5.4)",4.641309232603964,6
+MMR,es_saidi_proxy,2016,171.60000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=11.0, h=1.3)",5.145166187053862,8
+NAM,es_saidi_proxy,2014,41.76,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.6, h=5.8)",3.731938943574383,10
+NPL,es_saidi_proxy,2013,375.84,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=8.7, h=3.6)",5.929163520910603,11
+NIC,es_saidi_proxy,2016,49.92,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.6, h=2.6)",3.9104217240611723,8
+NER,es_saidi_proxy,2017,1372.8000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=22.0, h=5.2)",7.224607728733698,7
+NGA,es_saidi_proxy,2014,4565.759999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=32.8, h=11.6)",8.426340263290417,10
+MKD,es_saidi_proxy,2019,63.36,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.1, h=4.8)",4.14883274750617,5
+PAK,es_saidi_proxy,2022,4461.599999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=22.0, h=16.9) [duration from previous survey]",8.403262725075344,2
+PAN,es_saidi_proxy,2010,8.64,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.6, h=1.2)",2.1564025828159643,14
+PNG,es_saidi_proxy,2015,2363.16,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=41.9, h=4.7)",7.767754985432105,9
+PRY,es_saidi_proxy,2017,24.48,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.7, h=1.2)",3.1978564576441255,7
+PER,es_saidi_proxy,2017,27.599999999999998,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.5, h=4.6)",3.317815772723104,7
+PHL,es_saidi_proxy,2015,3.6000000000000005,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.1, h=3.0)",1.2809338454620645,9
+POL,es_saidi_proxy,2019,11.760000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=4.9)",2.464703942470481,5
+PRT,es_saidi_proxy,2019,3.24,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.3, h=0.9)",1.1755733298042381,5
+ROU,es_saidi_proxy,2019,36.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.2, h=2.5)",3.58351893845611,5
+RUS,es_saidi_proxy,2019,7.440000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=3.1)",2.0068708488450007,5
+RWA,es_saidi_proxy,2019,28.799999999999997,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.4, h=1.0)",3.3603753871419,5
+WSM,es_saidi_proxy,2009,226.31999999999994,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.6, h=4.1)",5.421949926993311,15
+SEN,es_saidi_proxy,2014,129.60000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=6.0, h=1.8)",4.864452783918175,10
+SRB,es_saidi_proxy,2019,21.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.7, h=2.5)",3.044522437723423,5
+SLE,es_saidi_proxy,2023,648.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.0, h=13.5) [duration from previous survey]",6.473890696352274,1
+SVK,es_saidi_proxy,2019,15.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.5, h=2.5)",2.70805020110221,5
+SVN,es_saidi_proxy,2019,6.12,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.3, h=1.7)",1.8115620965242347,5
+SLB,es_saidi_proxy,2015,147.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.9, h=2.5)",4.990432586778736,9
+ZAF,es_saidi_proxy,2020,415.79999999999995,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=7.7, h=4.5) [duration from previous survey]",6.030204375423913,4
+SSD,es_saidi_proxy,2014,84.60000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.5, h=4.7)",4.437934266612178,10
+LKA,es_saidi_proxy,2011,73.8,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.1, h=1.5)",4.301358731606427,13
+KNA,es_saidi_proxy,2010,146.16,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.2, h=2.9)",4.9847019120697516,14
+LCA,es_saidi_proxy,2010,75.60000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=3.0, h=2.1)",4.3254562831854875,14
+VCT,es_saidi_proxy,2010,30.599999999999998,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.7, h=1.5)",3.4210000089583352,14
+SDN,es_saidi_proxy,2014,102.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=3.4, h=2.5)",4.624972813284271,10
+SUR,es_saidi_proxy,2018,94.07999999999998,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.8, h=2.8)",4.544145484150317,6
+TJK,es_saidi_proxy,2019,43.67999999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.3, h=2.8)",3.7768903314366495,5
+TZA,es_saidi_proxy,2013,672.84,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=8.9, h=6.3)",6.511507559923581,11
+THA,es_saidi_proxy,2016,4.08,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=1.7)",1.4060969884160703,8
+TLS,es_saidi_proxy,2021,70.56,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.4, h=4.2) [duration from previous survey]",4.256463411698536,3
+TGO,es_saidi_proxy,2016,138.60000000000002,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=5.5, h=2.1)",4.931592086755803,8
+TON,es_saidi_proxy,2009,36.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.0, h=1.5)",3.58351893845611,15
+TTO,es_saidi_proxy,2010,11.399999999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.5, h=1.9)",2.4336133554004498,14
+TUN,es_saidi_proxy,2020,42.12,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.9, h=3.9)",3.740522687265775,4
+TUR,es_saidi_proxy,2019,16.799999999999997,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.7, h=2.0)",2.821378886409213,5
+UGA,es_saidi_proxy,2013,763.56,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=6.3, h=10.1)",6.637991707032701,11
+UKR,es_saidi_proxy,2019,18.6,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.5, h=3.1)",2.9231615807191558,5
+URY,es_saidi_proxy,2017,42.24000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.8, h=4.4)",3.743367639398006,7
+UZB,es_saidi_proxy,2019,52.43999999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.9, h=2.3)",3.959669658895499,5
+VUT,es_saidi_proxy,2009,34.56,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=1.6, h=1.8)",3.542696943935855,15
+VEN,es_saidi_proxy,2010,65.52000000000001,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=2.6, h=2.1)",4.182355439544814,14
+VNM,es_saidi_proxy,2015,18.0,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=0.2, h=7.5)",2.8903717578961645,9
+PSE,es_saidi_proxy,2019,1224.7199999999998,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=16.2, h=6.3)",7.110467525423825,5
+YEM,es_saidi_proxy,2013,2095.2,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=38.8, h=4.5)",7.647404293193502,11
+ZMB,es_saidi_proxy,2019,1739.6399999999999,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=13.3, h=10.9)",7.461433474250806,5
+ZWE,es_saidi_proxy,2016,280.8,"WBES IC.FRM.INFRA.IN2 x IN3_C x 12 (n=4.5, h=5.2)",5.637642672151656,8
+ERI,es_pct_firms_outage,2009,20.54837,WDI IC.ELC.OUTG.ZS,-1.3523667897585492,15
+FSM,es_pct_firms_outage,2009,85.15315,WDI IC.ELC.OUTG.ZS,1.7466636784295624,15
+KNA,es_pct_firms_outage,2010,94.03081,WDI IC.ELC.OUTG.ZS,2.757011254716518,14
+VEN,es_pct_firms_outage,2010,64.6447,WDI IC.ELC.OUTG.ZS,0.6034578115826539,14
+DMA,es_pct_firms_outage,2010,100.0,WDI IC.ELC.OUTG.ZS,4.595119850134589,14
+BHS,es_pct_firms_outage,2010,74.99667,WDI IC.ELC.OUTG.ZS,1.0984346965527327,14
+GUY,es_pct_firms_outage,2010,81.80511,WDI IC.ELC.OUTG.ZS,1.5031989256662996,14
+YEM,es_pct_firms_outage,2013,93.81377,WDI IC.ELC.OUTG.ZS,2.7189857926412473,11
+SDN,es_pct_firms_outage,2014,93.71907,WDI IC.ELC.OUTG.ZS,2.7027836317269816,10
+NIC,es_pct_firms_outage,2016,49.94366,WDI IC.ELC.OUTG.ZS,-0.002253600953782953,8
+HND,es_pct_firms_outage,2016,69.82651,WDI IC.ELC.OUTG.ZS,0.8390500127832543,8
+MMR,es_pct_firms_outage,2016,94.91378,WDI IC.ELC.OUTG.ZS,2.9264339784927715,8
+ARG,es_pct_firms_outage,2017,65.1077,WDI IC.ELC.OUTG.ZS,0.6237766472965113,7
+BLR,es_pct_firms_outage,2018,24.81485,WDI IC.ELC.OUTG.ZS,-1.1085114737609738,6
+LBN,es_pct_firms_outage,2019,4.41219,WDI IC.ELC.OUTG.ZS,-3.0756741366330416,5
+UKR,es_pct_firms_outage,2019,30.14723,WDI IC.ELC.OUTG.ZS,-0.8402966963342542,5
+RUS,es_pct_firms_outage,2019,15.14781,WDI IC.ELC.OUTG.ZS,-1.7230548345496144,5
+LUX,es_pct_firms_outage,2020,22.79147,WDI IC.ELC.OUTG.ZS,-1.220123600002913,4
+ZAF,es_pct_firms_outage,2020,92.02374,WDI IC.ELC.OUTG.ZS,2.4455769573181882,4
+TLS,es_pct_firms_outage,2021,33.48143,WDI IC.ELC.OUTG.ZS,-0.6864902000235641,3
+IRQ,es_pct_firms_outage,2022,41.3479,WDI IC.ELC.OUTG.ZS,-0.34960174587842535,2
+PAK,es_pct_firms_outage,2022,50.676,WDI IC.ELC.OUTG.ZS,0.027041647731522747,2
+BGD,es_pct_firms_outage,2022,71.35041,WDI IC.ELC.OUTG.ZS,0.9124639578146623,2
+MDG,es_pct_firms_outage,2022,52.38755,WDI IC.ELC.OUTG.ZS,0.09557468601710926,2
+SYC,es_pct_firms_outage,2023,38.26547,WDI IC.ELC.OUTG.ZS,-0.4782954948539566,1
+TGO,es_pct_firms_outage,2023,86.13389,WDI IC.ELC.OUTG.ZS,1.826455212505212,1
+BGR,es_pct_firms_outage,2023,20.19131,WDI IC.ELC.OUTG.ZS,-1.3743800819443548,1
+BIH,es_pct_firms_outage,2023,14.62915,WDI IC.ELC.OUTG.ZS,-1.7639885940826632,1
+SLE,es_pct_firms_outage,2023,66.22391,WDI IC.ELC.OUTG.ZS,0.6732884202651929,1
+SGP,es_pct_firms_outage,2023,0.11831,WDI IC.ELC.OUTG.ZS,-4.59511985013459,1
+PSE,es_pct_firms_outage,2023,42.21688,WDI IC.ELC.OUTG.ZS,-0.31387655044011753,1
+PHL,es_pct_firms_outage,2023,43.93494,WDI IC.ELC.OUTG.ZS,-0.24380289880559491,1
+CIV,es_pct_firms_outage,2023,80.34918,WDI IC.ELC.OUTG.ZS,1.4082628190553759,1
+BWA,es_pct_firms_outage,2023,64.15777,WDI IC.ELC.OUTG.ZS,0.5822183989431428,1
+CRI,es_pct_firms_outage,2023,51.41729,WDI IC.ELC.OUTG.ZS,0.05670679092905858,1
+COL,es_pct_firms_outage,2023,30.55767,WDI IC.ELC.OUTG.ZS,-0.8208809060004899,1
+TCD,es_pct_firms_outage,2023,96.175,WDI IC.ELC.OUTG.ZS,3.2246109813598594,1
+RWA,es_pct_firms_outage,2023,60.58709,WDI IC.ELC.OUTG.ZS,0.4299884064681185,1
+BRB,es_pct_firms_outage,2023,63.02742,WDI IC.ELC.OUTG.ZS,0.5333933129713287,1
+CAF,es_pct_firms_outage,2023,89.27955,WDI IC.ELC.OUTG.ZS,2.1196193259241567,1
+PER,es_pct_firms_outage,2023,33.51228,WDI IC.ELC.OUTG.ZS,-0.6851053301297396,1
+GHA,es_pct_firms_outage,2023,73.76318,WDI IC.ELC.OUTG.ZS,1.0336959234097585,1
+GMB,es_pct_firms_outage,2023,86.94115,WDI IC.ELC.OUTG.ZS,1.8957653881453538,1
+HKG,es_pct_firms_outage,2023,3.93921,WDI IC.ELC.OUTG.ZS,-3.194001024638221,1
+HRV,es_pct_firms_outage,2023,17.65063,WDI IC.ELC.OUTG.ZS,-1.540199329527882,1
+MUS,es_pct_firms_outage,2023,40.38035,WDI IC.ELC.OUTG.ZS,-0.3896419372150598,1
+MNE,es_pct_firms_outage,2023,55.39978,WDI IC.ELC.OUTG.ZS,0.21683683087694106,1
+MKD,es_pct_firms_outage,2023,18.66334,WDI IC.ELC.OUTG.ZS,-1.4720356655287146,1
+PRY,es_pct_firms_outage,2023,75.65009,WDI IC.ELC.OUTG.ZS,1.1335904764998108,1
+ROU,es_pct_firms_outage,2023,29.99352,WDI IC.ELC.OUTG.ZS,-0.8476064508626645,1
+SLV,es_pct_firms_outage,2023,36.23701,WDI IC.ELC.OUTG.ZS,-0.5650919557349627,1
+SVK,es_pct_firms_outage,2023,14.65465,WDI IC.ELC.OUTG.ZS,-1.7619482749659554,1
+PRT,es_pct_firms_outage,2023,9.83731,WDI IC.ELC.OUTG.ZS,-2.21543340542688,1
+GEO,es_pct_firms_outage,2023,42.39107,WDI IC.ELC.OUTG.ZS,-0.3067398635591387,1
+NPL,es_pct_firms_outage,2023,75.83726,WDI IC.ELC.OUTG.ZS,1.1437779513699808,1
+EST,es_pct_firms_outage,2023,26.16258,WDI IC.ELC.OUTG.ZS,-1.037535503593269,1
+LSO,es_pct_firms_outage,2023,64.5515,WDI IC.ELC.OUTG.ZS,0.5993824158569682,1
+HUN,es_pct_firms_outage,2023,27.53035,WDI IC.ELC.OUTG.ZS,-0.9678788210476109,1
+IDN,es_pct_firms_outage,2023,12.69913,WDI IC.ELC.OUTG.ZS,-1.9278269412506028,1
+NZL,es_pct_firms_outage,2023,36.0231,WDI IC.ELC.OUTG.ZS,-0.57436168136331,1
+GRC,es_pct_firms_outage,2023,21.25569,WDI IC.ELC.OUTG.ZS,-1.3095813968933072,1
+VUT,es_pct_firms_outage,2023,77.27688,WDI IC.ELC.OUTG.ZS,1.224011908049914,1
+WSM,es_pct_firms_outage,2023,66.30814,WDI IC.ELC.OUTG.ZS,0.6770563997641077,1
+VNM,es_pct_firms_outage,2023,43.01398,WDI IC.ELC.OUTG.ZS,-0.28128079546094154,1
+KGZ,es_pct_firms_outage,2023,45.38615,WDI IC.ELC.OUTG.ZS,-0.18508052116161722,1
+KHM,es_pct_firms_outage,2023,42.82474,WDI IC.ELC.OUTG.ZS,-0.28900531436889704,1
+MAR,es_pct_firms_outage,2023,10.88711,WDI IC.ELC.OUTG.ZS,-2.1023244722830463,1
+MEX,es_pct_firms_outage,2023,28.44306,WDI IC.ELC.OUTG.ZS,-0.9225893023232256,1
+TZA,es_pct_firms_outage,2023,34.12547,WDI IC.ELC.OUTG.ZS,-0.6577078458071651,1
+GNQ,es_pct_firms_outage,2024,33.32281,WDI IC.ELC.OUTG.ZS,-0.6936207679466808,0
+GBR,es_pct_firms_outage,2024,14.28833,WDI IC.ELC.OUTG.ZS,-1.7915458688565045,0
+NAM,es_pct_firms_outage,2024,53.67754,WDI IC.ELC.OUTG.ZS,0.1473677238268285,0
+BHR,es_pct_firms_outage,2024,15.21687,WDI IC.ELC.OUTG.ZS,-1.7176919035030251,0
+CPV,es_pct_firms_outage,2024,39.56324,WDI IC.ELC.OUTG.ZS,-0.42369712477395455,0
+CMR,es_pct_firms_outage,2024,93.30515,WDI IC.ELC.OUTG.ZS,2.6345367305025706,0
+ESP,es_pct_firms_outage,2024,18.791,WDI IC.ELC.OUTG.ZS,-1.4636480466570252,0
+PNG,es_pct_firms_outage,2024,47.22895,WDI IC.ELC.OUTG.ZS,-0.11095569286028834,0
+CAN,es_pct_firms_outage,2024,31.43341,WDI IC.ELC.OUTG.ZS,-0.7799340498642552,0
+SWE,es_pct_firms_outage,2024,32.74107,WDI IC.ELC.OUTG.ZS,-0.7199195446266444,0
+BTN,es_pct_firms_outage,2024,18.56921,WDI IC.ELC.OUTG.ZS,-1.4782486242904527,0
+AGO,es_pct_firms_outage,2024,61.41448,WDI IC.ELC.OUTG.ZS,0.4647685614098982,0
+SWZ,es_pct_firms_outage,2024,58.49438,WDI IC.ELC.OUTG.ZS,0.34310184149216977,0
+TON,es_pct_firms_outage,2024,86.53012,WDI IC.ELC.OUTG.ZS,1.8600364797233295,0
+TUR,es_pct_firms_outage,2024,32.76436,WDI IC.ELC.OUTG.ZS,-0.7188621248199327,0
+TUN,es_pct_firms_outage,2024,35.46522,WDI IC.ELC.OUTG.ZS,-0.5986518053446366,0
+TJK,es_pct_firms_outage,2024,25.23688,WDI IC.ELC.OUTG.ZS,-1.086018298543839,0
+TKM,es_pct_firms_outage,2024,18.79751,WDI IC.ELC.OUTG.ZS,-1.463221497466561,0
+CYP,es_pct_firms_outage,2024,13.50728,WDI IC.ELC.OUTG.ZS,-1.8568314491906956,0
+JAM,es_pct_firms_outage,2024,87.58823,WDI IC.ELC.OUTG.ZS,1.9540014122244969,0
+MLT,es_pct_firms_outage,2024,55.05377,WDI IC.ELC.OUTG.ZS,0.2028434575883944,0
+MLI,es_pct_firms_outage,2024,87.10353,WDI IC.ELC.OUTG.ZS,1.9101437806562191,0
+IRL,es_pct_firms_outage,2024,30.21655,WDI IC.ELC.OUTG.ZS,-0.8370070881156232,0
+ISL,es_pct_firms_outage,2024,18.37256,WDI IC.ELC.OUTG.ZS,-1.4913072327862655,0
+JOR,es_pct_firms_outage,2024,14.2272,WDI IC.ELC.OUTG.ZS,-1.7965463145689193,0
+ISR,es_pct_firms_outage,2024,8.32917,WDI IC.ELC.OUTG.ZS,-2.398440414790477,0
+SEN,es_pct_firms_outage,2024,55.03805,WDI IC.ELC.OUTG.ZS,0.2022081876873806,0
+ECU,es_pct_firms_outage,2024,74.81625,WDI IC.ELC.OUTG.ZS,1.0888361621272613,0
+CHN,es_pct_firms_outage,2024,3.65744,WDI IC.ELC.OUTG.ZS,-3.271146724274962,0
+SSD,es_pct_firms_outage,2024,68.36897,WDI IC.ELC.OUTG.ZS,0.770780465916337,0
+SRB,es_pct_firms_outage,2024,32.59859,WDI IC.ELC.OUTG.ZS,-0.7263969016772042,0
+SVN,es_pct_firms_outage,2024,18.39449,WDI IC.ELC.OUTG.ZS,-1.4898456209530446,0
+COD,es_pct_firms_outage,2024,77.36276,WDI IC.ELC.OUTG.ZS,1.22890919008488,0
+COG,es_pct_firms_outage,2024,77.10931,WDI IC.ELC.OUTG.ZS,1.2144937478711868,0
+MYS,es_pct_firms_outage,2024,22.31538,WDI IC.ELC.OUTG.ZS,-1.2473811701422282,0
+UZB,es_pct_firms_outage,2024,14.70072,WDI IC.ELC.OUTG.ZS,-1.758269541487757,0
+LVA,es_pct_firms_outage,2024,19.92662,WDI IC.ELC.OUTG.ZS,-1.3908869379926003,0
+MDA,es_pct_firms_outage,2024,50.93729,WDI IC.ELC.OUTG.ZS,0.037495992504952606,0
+KAZ,es_pct_firms_outage,2024,32.45365,WDI IC.ELC.OUTG.ZS,-0.7330011113332491,0
+KOR,es_pct_firms_outage,2024,4.67344,WDI IC.ELC.OUTG.ZS,-3.015413053462362,0
+ITA,es_pct_firms_outage,2024,9.59413,WDI IC.ELC.OUTG.ZS,-2.243157745794781,0
+AZE,es_pct_firms_outage,2024,10.25782,WDI IC.ELC.OUTG.ZS,-2.168900551120099,0
+BEN,es_pct_firms_outage,2024,86.14925,WDI IC.ELC.OUTG.ZS,1.8277418743985012,0
+BFA,es_pct_firms_outage,2024,92.48812,WDI IC.ELC.OUTG.ZS,2.510594436500321,0
+URY,es_pct_firms_outage,2024,40.21897,WDI IC.ELC.OUTG.ZS,-0.3963496116832073,0
+USA,es_pct_firms_outage,2024,22.63454,WDI IC.ELC.OUTG.ZS,-1.2290633695930733,0
+LAO,es_pct_firms_outage,2024,41.46328,WDI IC.ELC.OUTG.ZS,-0.34484603335318004,0
+ARM,es_pct_firms_outage,2024,56.13684,WDI IC.ELC.OUTG.ZS,0.24671749367964496,0
+ATG,es_pct_firms_outage,2025,91.9015,WDI IC.ELC.OUTG.ZS,2.4290384919733508,0
+AUS,es_pct_firms_outage,2025,56.60779,WDI IC.ELC.OUTG.ZS,0.26586667633949695,0
+MRT,es_pct_firms_outage,2025,84.26553,WDI IC.ELC.OUTG.ZS,1.6781190375130532,0
+BEL,es_pct_firms_outage,2025,27.29483,WDI IC.ELC.OUTG.ZS,-0.9797151892114002,0
+AUT,es_pct_firms_outage,2025,9.52804,WDI IC.ELC.OUTG.ZS,-2.250800938246188,0
+UGA,es_pct_firms_outage,2025,79.93642,WDI IC.ELC.OUTG.ZS,1.3823253374756141,0
+VCT,es_pct_firms_outage,2025,72.09136,WDI IC.ELC.OUTG.ZS,0.9489978852392742,0
+BDI,es_pct_firms_outage,2025,93.88009,WDI IC.ELC.OUTG.ZS,2.7304709391192565,0
+KOS,es_pct_firms_outage,2025,49.69767,WDI IC.ELC.OUTG.ZS,-0.012093347384559174,0
+MDV,es_pct_firms_outage,2025,71.49152,WDI IC.ELC.OUTG.ZS,0.9193772543907999,0
+KEN,es_pct_firms_outage,2025,74.61011,WDI IC.ELC.OUTG.ZS,1.07792495752267,0
+KIR,es_pct_firms_outage,2025,87.99653,WDI IC.ELC.OUTG.ZS,1.9921016072285262,0
+KWT,es_pct_firms_outage,2025,3.47287,WDI IC.ELC.OUTG.ZS,-3.3248427672828598,0
+LTU,es_pct_firms_outage,2025,27.27332,WDI IC.ELC.OUTG.ZS,-0.9807993698813469,0
+LKA,es_pct_firms_outage,2025,38.12524,WDI IC.ELC.OUTG.ZS,-0.48423581210372413,0
+LBR,es_pct_firms_outage,2025,64.48473,WDI IC.ELC.OUTG.ZS,0.5964657067449647,0
+LCA,es_pct_firms_outage,2025,50.21803,WDI IC.ELC.OUTG.ZS,0.00872125527801613,0
+ETH,es_pct_firms_outage,2025,85.86966,WDI IC.ELC.OUTG.ZS,1.8045063065171476,0
+NER,es_pct_firms_outage,2025,75.11287,WDI IC.ELC.OUTG.ZS,1.104641113213584,0
+NOR,es_pct_firms_outage,2025,35.50731,WDI IC.ELC.OUTG.ZS,-0.5968132932690434,0
+NLD,es_pct_firms_outage,2025,20.17,WDI IC.ELC.OUTG.ZS,-1.375703021691587,0
+PAN,es_pct_firms_outage,2025,22.74878,WDI IC.ELC.OUTG.ZS,-1.2225511909480198,0
+NGA,es_pct_firms_outage,2025,82.49201,WDI IC.ELC.OUTG.ZS,1.5500440920046494,0
+FRA,es_pct_firms_outage,2025,30.09888,WDI IC.ELC.OUTG.ZS,-0.8425937102410208,0
+GAB,es_pct_firms_outage,2025,87.09931,WDI IC.ELC.OUTG.ZS,1.9097681635889943,0
+GNB,es_pct_firms_outage,2025,72.17525,WDI IC.ELC.OUTG.ZS,0.9531712769509763,0
+GIN,es_pct_firms_outage,2025,91.10287,WDI IC.ELC.OUTG.ZS,2.326260554788873,0
+GTM,es_pct_firms_outage,2025,70.7322,WDI IC.ELC.OUTG.ZS,0.8824129791664715,0
+JPN,es_pct_firms_outage,2025,10.4854,WDI IC.ELC.OUTG.ZS,-2.144417927104503,0
+MOZ,es_pct_firms_outage,2025,58.78262,WDI IC.ELC.OUTG.ZS,0.3549862209172023,0
+MNG,es_pct_firms_outage,2025,27.17803,WDI IC.ELC.OUTG.ZS,-0.9856087690570972,0
+MWI,es_pct_firms_outage,2025,89.11868,WDI IC.ELC.OUTG.ZS,2.1029214069810522,0
+GRD,es_pct_firms_outage,2025,59.69669,WDI IC.ELC.OUTG.ZS,0.39284297540052737,0
+IND,es_pct_firms_outage,2025,15.37491,WDI IC.ELC.OUTG.ZS,-1.705493834730471,0
+SUR,es_pct_firms_outage,2025,61.68093,WDI IC.ELC.OUTG.ZS,0.47602712346532594,0
+STP,es_pct_firms_outage,2025,75.70522,WDI IC.ELC.OUTG.ZS,1.1365856020172074,0
+CHL,es_pct_firms_outage,2025,52.83522,WDI IC.ELC.OUTG.ZS,0.11353058617566533,0
+CZE,es_pct_firms_outage,2025,38.29998,WDI IC.ELC.OUTG.ZS,-0.47683488106714567,0
+POL,es_pct_firms_outage,2025,4.95706,WDI IC.ELC.OUTG.ZS,-2.9535159664189106,0
+COM,es_pct_firms_outage,2025,91.69717,WDI IC.ELC.OUTG.ZS,2.401895096738277,0
+EGY,es_pct_firms_outage,2025,35.62734,WDI IC.ELC.OUTG.ZS,-0.59157568816645,0
+DNK,es_pct_firms_outage,2025,31.32667,WDI IC.ELC.OUTG.ZS,-0.7848911028362872,0
+DJI,es_pct_firms_outage,2025,56.58784,WDI IC.ELC.OUTG.ZS,0.26505453494424985,0
+DEU,es_pct_firms_outage,2025,5.84051,WDI IC.ELC.OUTG.ZS,-2.7801719248303693,0
+DOM,es_pct_firms_outage,2025,40.14577,WDI IC.ELC.OUTG.ZS,-0.3993950262747341,0
+FJI,es_pct_firms_outage,2025,84.88577,WDI IC.ELC.OUTG.ZS,1.7256697861559296,0
+FIN,es_pct_firms_outage,2025,37.96796,WDI IC.ELC.OUTG.ZS,-0.4909083795827408,0
+QAT,es_pct_firms_outage,2025,0.0,WDI IC.ELC.OUTG.ZS,-4.59511985013459,0
+SAU,es_pct_firms_outage,2025,0.66709,WDI IC.ELC.OUTG.ZS,-4.59511985013459,0
+SOM,es_pct_firms_outage,2025,52.56361,WDI IC.ELC.OUTG.ZS,0.1026343995545975,0
+BLZ,es_pct_firms_outage,2025,79.92089,WDI IC.ELC.OUTG.ZS,1.381357299282343,0
+BRA,es_pct_firms_outage,2025,59.63993,WDI IC.ELC.OUTG.ZS,0.3904843863125388,0
+CHE,es_pct_firms_outage,2025,10.29572,WDI IC.ELC.OUTG.ZS,-2.164790207633842,0
+TTO,es_pct_firms_outage,2025,48.88788,WDI IC.ELC.OUTG.ZS,-0.04449213808302373,0
+SLB,es_pct_firms_outage,2025,81.34393,WDI IC.ELC.OUTG.ZS,1.472514652718614,0
+THA,es_pct_firms_outage,2025,13.19124,WDI IC.ELC.OUTG.ZS,-1.8841545653084384,0
+BRN,es_pct_firms_outage,2025,44.42595,WDI IC.ELC.OUTG.ZS,-0.22389260751933324,0
+ALB,es_pct_firms_outage,2025,33.15901,WDI IC.ELC.OUTG.ZS,-0.701002040533498,0
+BOL,es_pct_firms_outage,2025,32.42686,WDI IC.ELC.OUTG.ZS,-0.7342234751084133,0
+ZMB,es_pct_firms_outage,2025,89.64607,WDI IC.ELC.OUTG.ZS,2.158503204161163,0
+ZWE,es_pct_firms_outage,2025,52.53521,WDI IC.ELC.OUTG.ZS,0.10149543845653602,0
+AFG,es_pct_firms_outage,2025,41.83391,WDI IC.ELC.OUTG.ZS,-0.3295952842158366,0
+ZAF,afrobarometer_reliable_share,2025,0.7926829268292683,Afrobarometer R10 PAP18: 65% reliable of 82% connected,1.3411739258394213,0
+AGO,afrobarometer_reliable_share,2024,0.7169811320754716,Afrobarometer R10 PAP18: 38% reliable of 53% connected,0.9295359586241755,0
+BEN,afrobarometer_reliable_share,2024,0.7708333333333334,Afrobarometer R10 PAP18: 37% reliable of 48% connected,1.2130226398458541,0
+BWA,afrobarometer_reliable_share,2024,0.8767123287671232,Afrobarometer R10 PAP18: 64% reliable of 73% connected,1.9616585060234522,0
+CPV,afrobarometer_reliable_share,2024,0.8602150537634409,Afrobarometer R10 PAP18: 80% reliable of 93% connected,1.817077277212345,0
+CMR,afrobarometer_reliable_share,2024,0.4931506849315068,Afrobarometer R10 PAP18: 36% reliable of 73% connected,-0.027398974188114503,0
+COM,afrobarometer_reliable_share,2025,0.36046511627906974,Afrobarometer R10 PAP18: 31% reliable of 86% connected,-0.5733459807473247,0
+COG,afrobarometer_reliable_share,2024,0.47540983606557374,Afrobarometer R10 PAP18: 29% reliable of 61% connected,-0.09844007281325265,0
+CIV,afrobarometer_reliable_share,2024,0.8414634146341463,Afrobarometer R10 PAP18: 69% reliable of 82% connected,1.6691571471357225,0
+SWZ,afrobarometer_reliable_share,2025,0.8651685393258427,Afrobarometer R10 PAP18: 77% reliable of 89% connected,1.8588987720656835,0
+GAB,afrobarometer_reliable_share,2024,0.7341772151898734,Afrobarometer R10 PAP18: 58% reliable of 79% connected,1.0159205728229965,0
+GMB,afrobarometer_reliable_share,2024,0.5714285714285714,Afrobarometer R10 PAP18: 40% reliable of 70% connected,0.28768207245178085,0
+GHA,afrobarometer_reliable_share,2024,0.7472527472527473,Afrobarometer R10 PAP18: 68% reliable of 91% connected,1.084013489246957,0
+GIN,afrobarometer_reliable_share,2024,0.21875,Afrobarometer R10 PAP18: 7% reliable of 32% connected,-1.2729656758128873,0
+GNB,afrobarometer_reliable_share,2025,0.7027027027027027,Afrobarometer R10 PAP18: 26% reliable of 37% connected,0.8602012652231117,0
+KEN,afrobarometer_reliable_share,2024,0.734375,Afrobarometer R10 PAP18: 47% reliable of 64% connected,1.0169342576538425,0
+LSO,afrobarometer_reliable_share,2024,0.9152542372881356,Afrobarometer R10 PAP18: 54% reliable of 59% connected,2.379546134130174,0
+LBR,afrobarometer_reliable_share,2024,0.7894736842105263,Afrobarometer R10 PAP18: 30% reliable of 38% connected,1.3217558399823195,0
+MDG,afrobarometer_reliable_share,2024,0.36,Afrobarometer R10 PAP18: 9% reliable of 25% connected,-0.5753641449035618,0
+MWI,afrobarometer_reliable_share,2024,0.7857142857142857,Afrobarometer R10 PAP18: 11% reliable of 14% connected,1.2992829841302609,0
+MLI,afrobarometer_reliable_share,2024,0.17142857142857143,Afrobarometer R10 PAP18: 6% reliable of 35% connected,-1.575536360758419,0
+MAR,afrobarometer_reliable_share,2024,0.967741935483871,Afrobarometer R10 PAP18: 90% reliable of 93% connected,3.4011973816621563,0
+MUS,afrobarometer_reliable_share,2024,1.0,Afrobarometer R10 PAP18: 98% reliable of 98% connected,3.8918202981106256,0
+MRT,afrobarometer_reliable_share,2025,0.6842105263157895,Afrobarometer R10 PAP18: 39% reliable of 57% connected,0.7731898882334819,0
+MOZ,afrobarometer_reliable_share,2025,0.7380952380952381,Afrobarometer R10 PAP18: 31% reliable of 42% connected,1.0360919316867758,0
+NAM,afrobarometer_reliable_share,2024,0.7708333333333334,Afrobarometer R10 PAP18: 37% reliable of 48% connected,1.2130226398458541,0
+NGA,afrobarometer_reliable_share,2024,0.14084507042253522,Afrobarometer R10 PAP18: 10% reliable of 71% connected,-1.8082887711792655,0
+UGA,afrobarometer_reliable_share,2024,0.5357142857142857,Afrobarometer R10 PAP18: 15% reliable of 28% connected,0.14310084364067324,0
+STP,afrobarometer_reliable_share,2024,0.8928571428571429,Afrobarometer R10 PAP18: 75% reliable of 84% connected,2.1202635362000914,0
+SEN,afrobarometer_reliable_share,2025,0.88,Afrobarometer R10 PAP18: 66% reliable of 75% connected,1.9924301646902063,0
+SYC,afrobarometer_reliable_share,2024,0.9693877551020408,Afrobarometer R10 PAP18: 95% reliable of 98% connected,3.45526460293243,0
+SLE,afrobarometer_reliable_share,2025,0.3333333333333333,Afrobarometer R10 PAP18: 8% reliable of 24% connected,-0.6931471805599454,0
+TZA,afrobarometer_reliable_share,2024,0.6538461538461539,Afrobarometer R10 PAP18: 34% reliable of 52% connected,0.6359887667199968,0
+TCD,afrobarometer_reliable_share,2025,0.1875,Afrobarometer R10 PAP18: 3% reliable of 16% connected,-1.466337068793427,0
+TGO,afrobarometer_reliable_share,2024,0.75,Afrobarometer R10 PAP18: 48% reliable of 64% connected,1.0986122886681098,0
+TUN,afrobarometer_reliable_share,2024,0.9361702127659575,Afrobarometer R10 PAP18: 88% reliable of 94% connected,2.685577345250152,0
+ZMB,afrobarometer_reliable_share,2024,0.14285714285714285,Afrobarometer R10 PAP18: 4% reliable of 28% connected,-1.791759469228055,0
+ZWE,afrobarometer_reliable_share,2024,0.4117647058823529,Afrobarometer R10 PAP18: 14% reliable of 34% connected,-0.35667494393873245,0

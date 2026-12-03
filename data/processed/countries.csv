@@ -1,0 +1,217 @@
+iso3,name,region,income_group,pop,access_pct_year,access_pct,access_urban_pct_year,access_urban_pct,access_rural_pct_year,access_rural_pct,urban_pct_year,urban_pct,gdppc_ppp_year,gdppc_ppp,td_loss_pct_year,td_loss_pct,access_imputed,lmic
+ABW,Aruba,america,high_income,107995.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,61.79094,2024.0,45428.00273,,,False,False
+AFG,Afghanistan,south_asia,low_income,42647492.0,2024.0,87.8,2024.0,97.0,2024.0,84.6,2024.0,25.70074,2024.0,1964.45229,,,False,True
+AGO,Angola,sub_saharan_africa,lower_middle_income,37885849.0,2024.0,55.5,2024.0,78.0,2024.0,1.3,2024.0,70.65514,2024.0,8752.79747,2024.0,11.26499,False,True
+ALB,Albania,europe_central_asia,upper_middle_income,2377128.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,58.54636,2024.0,21640.98358,2024.0,18.04967,False,True
+AND,Andorra,europe_central_asia,high_income,81938.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,88.885,2024.0,66232.74442,,,False,False
+ARE,UAE,middle_east_north_africa,high_income,10986400.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,85.81711,2024.0,69701.78584,2024.0,5.56631,False,False
+ARG,Argentina,america,upper_middle_income,45696159.0,2024.0,98.4,2024.0,100.0,2024.0,79.8,2024.0,92.27423,2024.0,26771.96577,2024.0,21.83601,False,True
+ARM,Armenia,europe_central_asia,upper_middle_income,3033500.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,65.81137,2024.0,20078.7849,2024.0,5.09215,False,True
+ASM,American Samoa,east_asia_pacific,high_income,46765.0,,100.0,,,,,2024.0,80.9447,,,,,True,False
+ATG,Antigua and Barbuda,america,high_income,93772.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,24.39069,2024.0,29298.64742,,,False,False
+AUS,Australia,east_asia_pacific,high_income,27194286.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,87.60215,2024.0,60309.58318,2024.0,4.77844,False,False
+AUT,Austria,europe_central_asia,high_income,9177982.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,69.46582,2024.0,63787.98917,2024.0,3.82132,False,False
+AZE,Azerbaijan,europe_central_asia,upper_middle_income,10202830.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,58.5738,2024.0,22090.5298,2024.0,7.92975,False,True
+BDI,Burundi,sub_saharan_africa,low_income,14047786.0,2024.0,20.1,2024.0,70.0,2024.0,3.6,2024.0,24.83028,2024.0,1048.05557,,,False,True
+BEL,Belgium,europe_central_asia,high_income,11858610.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,87.61266,2024.0,63311.27669,2024.0,4.29779,False,False
+BEN,Benin,sub_saharan_africa,lower_middle_income,14462724.0,2024.0,59.0,2024.0,71.6,2024.0,45.0,2024.0,52.54554,2024.0,3901.32588,2024.0,60.86957,False,True
+BFA,Burkina Faso,sub_saharan_africa,low_income,23548781.0,2024.0,34.0,2024.0,87.8,2024.0,12.7,2024.0,28.33525,2024.0,2548.50248,2024.0,12.71115,False,True
+BGD,Bangladesh,south_asia,lower_middle_income,173562364.0,2024.0,99.5,2024.0,99.5,2024.0,99.6,2024.0,32.67832,2024.0,8486.78496,2024.0,8.18771,False,True
+BGR,Bulgaria,europe_central_asia,high_income,6441421.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,73.94994,2024.0,34221.38669,2024.0,6.00493,False,False
+BHR,Bahrain,middle_east_north_africa,high_income,1588670.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,59060.18184,2024.0,2.82821,False,False
+BHS,Bahamas,america,high_income,401283.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,81.32493,2024.0,36244.05001,,,False,False
+BIH,Bosnia and Herzegovina,europe_central_asia,upper_middle_income,3164253.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,52.12243,2024.0,20578.49954,2024.0,7.92744,False,True
+BLR,Belarus,europe_central_asia,upper_middle_income,9132629.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,79.1551,2024.0,29135.94651,2024.0,6.56849,False,True
+BLZ,Belize,america,upper_middle_income,417072.0,2024.0,99.6,2024.0,99.8,2024.0,99.5,2024.0,41.75321,2024.0,12621.4082,,,False,True
+BMU,Bermuda,america,high_income,64636.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,104299.94436,,,False,False
+BOL,Bolivia,america,lower_middle_income,12413315.0,2024.0,96.6,2024.0,99.8,2024.0,88.7,2024.0,71.23615,2024.0,11329.15181,2024.0,8.91376,False,True
+BRA,Brazil,america,upper_middle_income,211998573.0,2024.0,99.8,2024.0,99.9,2024.0,99.2,2024.0,87.89585,2024.0,19652.3655,2024.0,14.97215,False,True
+BRB,Barbados,america,high_income,282467.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,59.5397,2024.0,21557.52764,,,False,False
+BRN,Brunei,east_asia_pacific,high_income,462721.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,74.89831,2024.0,79071.73338,2024.0,12.70005,False,False
+BTN,Bhutan,south_asia,lower_middle_income,791524.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,42.56452,2024.0,15603.88713,,,False,True
+BWA,Botswana,sub_saharan_africa,upper_middle_income,2521139.0,2024.0,80.2,2024.0,96.7,2024.0,45.9,2024.0,67.46235,2024.0,18107.61445,2024.0,23.18713,False,True
+CAF,Central African Republic,sub_saharan_africa,low_income,5330690.0,2024.0,18.2,2024.0,38.8,2024.0,2.0,2024.0,44.12436,2024.0,1111.21942,,,False,True
+CAN,Canada,america,high_income,41262329.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,82.70026,2024.0,57534.09152,2024.0,4.40535,False,False
+CHANISL,Channel Islands,europe_central_asia,high_income,168126.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,32.70562,,,,,False,False
+CHE,Switzerland,europe_central_asia,high_income,9005582.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,85.46154,2024.0,85448.05856,2024.0,5.01349,False,False
+CHL,Chile,america,high_income,19764771.0,2024.0,99.0,2024.0,100.0,2024.0,90.7,2024.0,88.99509,2024.0,30267.64409,2024.0,6.1949,False,False
+CHN,China,east_asia_pacific,upper_middle_income,1408975000.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,65.8947,2024.0,23841.47691,2024.0,3.05788,False,True
+CIV,Cote d'Ivoire,sub_saharan_africa,lower_middle_income,31934230.0,2024.0,72.9,2024.0,94.3,2024.0,47.7,2024.0,53.97331,2024.0,6747.03797,2024.0,13.68278,False,True
+CMR,Cameroon,sub_saharan_africa,lower_middle_income,29123744.0,2024.0,72.0,2024.0,95.6,2024.0,42.7,2024.0,55.40317,2024.0,4916.93354,2024.0,24.82288,False,True
+COD,"Congo, Dem. Rep.",sub_saharan_africa,low_income,109276265.0,2024.0,22.5,2024.0,55.0,2024.0,1.0,2024.0,44.74558,2024.0,1601.70927,2024.0,9.08027,False,True
+COG,"Congo, Rep.",sub_saharan_africa,lower_middle_income,6332961.0,2024.0,53.0,2024.0,72.0,2024.0,19.4,2024.0,63.88661,2024.0,6152.56509,2024.0,51.30875,False,True
+COL,Colombia,america,upper_middle_income,52886363.0,2024.0,98.9,2024.0,99.9,2024.0,95.2,2024.0,78.52108,2024.0,18481.83749,2024.0,8.27576,False,True
+COM,Comoros,sub_saharan_africa,lower_middle_income,866628.0,2024.0,91.7,2024.0,98.5,2024.0,88.2,2024.0,33.53922,2024.0,3556.03843,,,False,True
+CPV,Cape Verde,sub_saharan_africa,upper_middle_income,524877.0,2024.0,98.4,2024.0,98.6,2024.0,97.7,2024.0,76.77215,2024.0,9825.5341,,,False,True
+CRI,Costa Rica,america,high_income,5129910.0,2024.0,99.8,2024.0,99.9,2024.0,99.4,2024.0,79.31077,2024.0,27325.04705,2024.0,9.89103,False,False
+CUB,Cuba,america,upper_middle_income,10979783.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,77.16649,,,2024.0,16.21276,False,True
+CYM,Cayman Islands,america,high_income,74457.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,80996.65066,,,False,False
+CYP,Cyprus,europe_central_asia,high_income,1358282.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,66.68243,2024.0,52861.83594,2024.0,4.06039,False,False
+CZE,Czech Republic,europe_central_asia,high_income,10905028.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,72.7948,2024.0,47972.53172,2024.0,4.26522,False,False
+DEU,Germany,europe_central_asia,high_income,83516593.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,82.02114,2024.0,62654.60226,2024.0,5.07637,False,False
+DJI,Djibouti,middle_east_north_africa,lower_middle_income,1168722.0,2024.0,69.2,2024.0,74.9,2024.0,53.9,2024.0,72.90526,2024.0,6871.1244,,,False,True
+DMA,Dominica,america,upper_middle_income,66205.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,73.54498,2024.0,18739.36404,,,False,True
+DNK,Denmark,europe_central_asia,high_income,5976992.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,88.69606,2024.0,71034.57897,2024.0,6.52943,False,False
+DOM,Dominican Republic,america,upper_middle_income,11427557.0,2024.0,99.5,2024.0,99.8,2024.0,98.7,2024.0,72.41219,2024.0,24229.88949,2024.0,7.8625,False,True
+DZA,Algeria,middle_east_north_africa,upper_middle_income,46814308.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,75.27929,2024.0,15501.9197,2024.0,8.86598,False,True
+ECU,Ecuador,america,upper_middle_income,18135478.0,2024.0,98.5,2024.0,100.0,2024.0,95.9,2024.0,63.23769,2024.0,13922.42228,2024.0,17.05266,False,True
+EGY,Egypt,middle_east_north_africa,lower_middle_income,116538258.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,42.80044,2024.0,16798.15158,2024.0,19.87448,False,True
+ERI,Eritrea,sub_saharan_africa,low_income,3535603.0,2024.0,55.3,2024.0,78.1,2024.0,43.2,2024.0,34.53655,,,2024.0,11.91406,False,True
+ESP,Spain,europe_central_asia,high_income,48848840.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,80.3152,2024.0,48460.29141,2024.0,8.28824,False,False
+EST,Estonia,europe_central_asia,high_income,1372341.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,70.69812,2024.0,41185.83484,2024.0,18.9893,False,False
+ETH,Ethiopia,sub_saharan_africa,low_income,132059767.0,2024.0,56.6,2024.0,95.1,2024.0,44.8,2024.0,23.62228,2024.0,2892.2222,2024.0,20.69549,False,True
+FIN,Finland,europe_central_asia,high_income,5619911.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,74.26372,2024.0,55901.32023,2024.0,3.66914,False,False
+FJI,Fiji,east_asia_pacific,upper_middle_income,928784.0,2024.0,95.9,2024.0,98.2,2024.0,92.5,2024.0,59.07666,2024.0,13592.46359,,,False,True
+FRA,France,europe_central_asia,high_income,68551653.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,78.79998,2024.0,54799.34827,2024.0,6.84303,False,False
+FRO,Faeroe Islands,europe_central_asia,high_income,54640.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,39.41323,2024.0,72113.65139,,,False,False
+FSM,"Micronesia, Fed. Sts.",east_asia_pacific,upper_middle_income,113160.0,2024.0,88.9,2024.0,98.8,2024.0,86.0,2024.0,22.45628,2024.0,3911.26632,,,False,True
+GAB,Gabon,sub_saharan_africa,upper_middle_income,2538952.0,2024.0,95.1,2024.0,99.0,2024.0,51.3,2024.0,91.86321,2024.0,18923.66166,2024.0,18.69483,False,True
+GBM,Isle of Man,europe_central_asia,high_income,84160.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,52.16334,,,,,False,False
+GBR,UK,europe_central_asia,high_income,69281000.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,83.24295,2024.0,53412.06472,2024.0,9.85372,False,False
+GEO,Georgia,europe_central_asia,upper_middle_income,3812518.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,61.07896,2024.0,24146.62341,2024.0,7.89659,False,True
+GHA,Ghana,sub_saharan_africa,lower_middle_income,34427414.0,2024.0,91.9,2024.0,98.6,2024.0,82.6,2024.0,58.36549,2024.0,7072.7988,2024.0,11.45695,False,True
+GIB,Gibraltar,europe_central_asia,high_income,39329.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,,,2024.0,16.52542,False,False
+GIN,Guinea,sub_saharan_africa,lower_middle_income,14754785.0,2024.0,53.8,2024.0,93.6,2024.0,29.4,2024.0,38.0713,2024.0,4016.34191,,,False,True
+GMB,Gambia,sub_saharan_africa,low_income,2759988.0,2024.0,69.0,2024.0,85.6,2024.0,39.2,2024.0,64.29941,2024.0,3057.68418,,,False,True
+GNB,Guinea-Bissau,sub_saharan_africa,low_income,2201352.0,2024.0,43.7,2024.0,65.6,2024.0,24.9,2024.0,46.1132,2024.0,2717.54207,,,False,True
+GNQ,Equatorial Guinea,sub_saharan_africa,upper_middle_income,1892516.0,2024.0,65.1,2024.0,89.3,2024.0,5.1,2024.0,71.3574,2024.0,14997.75644,2024.0,10.6571,False,True
+GRC,Greece,europe_central_asia,high_income,10405134.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,78.99679,2024.0,37474.27982,2024.0,9.85602,False,False
+GRD,Grenada,america,upper_middle_income,117207.0,2024.0,95.6,,,,,2024.0,36.5628,2024.0,17484.51539,,,False,True
+GRL,Greenland,europe_central_asia,high_income,56836.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,88.31953,2023.0,71037.53722,,,False,False
+GTM,Guatemala,america,upper_middle_income,18406359.0,2024.0,90.9,2024.0,99.2,2024.0,80.4,2024.0,55.9547,2024.0,12643.98412,2024.0,13.17337,False,True
+GUM,Guam,east_asia_pacific,high_income,167777.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,94.17263,,,,,False,False
+GUY,Guyana,america,high_income,831087.0,2024.0,93.0,2024.0,100.0,2024.0,90.5,2024.0,26.47772,2024.0,70516.70279,,,False,False
+HKG,"Hong Kong, China",east_asia_pacific,high_income,7524100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,66186.04486,2024.0,4.2112,False,False
+HND,Honduras,america,lower_middle_income,10825703.0,2024.0,95.5,2024.0,99.3,2024.0,90.1,2024.0,58.78507,2024.0,6590.84384,2024.0,31.51883,False,True
+HRV,Croatia,europe_central_asia,high_income,3866200.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,57.5159,2024.0,42828.79973,2024.0,12.00624,False,False
+HTI,Haiti,america,lower_middle_income,11772557.0,2024.0,53.9,2024.0,85.6,2024.0,15.0,2024.0,55.03727,2024.0,2783.79141,2024.0,15.30612,False,True
+HUN,Hungary,europe_central_asia,high_income,9562065.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,70.49183,2024.0,40747.19867,2024.0,7.10243,False,False
+IDN,Indonesia,east_asia_pacific,upper_middle_income,283487931.0,2024.0,99.9,2024.0,100.0,2024.0,99.7,2024.0,58.75096,2024.0,14470.71798,2024.0,6.11808,False,True
+IND,India,south_asia,lower_middle_income,1450935791.0,2024.0,99.9,2024.0,100.0,2024.0,99.9,2024.0,35.3789,2024.0,9416.05137,2024.0,14.5359,False,True
+IRL,Ireland,europe_central_asia,high_income,5395790.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,64.34704,2024.0,118833.31207,2024.0,8.15763,False,False
+IRN,Iran,middle_east_north_africa,upper_middle_income,91567738.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,77.02013,2024.0,17484.13201,2024.0,10.08558,False,True
+IRQ,Iraq,middle_east_north_africa,upper_middle_income,46042015.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,69.88615,2024.0,12725.04313,2024.0,58.70075,False,True
+ISL,Iceland,europe_central_asia,high_income,386506.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,94.1819,2024.0,68230.35665,2024.0,2.92272,False,False
+ISR,Israel,middle_east_north_africa,high_income,10002200.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,91.53619,2024.0,47388.72367,2024.0,5.59631,False,False
+ITA,Italy,europe_central_asia,high_income,58952704.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,69.60475,2024.0,53284.8745,2024.0,7.07915,False,False
+JAM,Jamaica,america,upper_middle_income,2839175.0,2024.0,97.7,2024.0,99.1,2024.0,95.7,2024.0,58.93016,2024.0,11340.26388,2024.0,25.8527,False,True
+JOR,Jordan,middle_east_north_africa,upper_middle_income,11552876.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,92.95014,2024.0,10468.26533,2024.0,10.95788,False,True
+JPN,Japan,east_asia_pacific,high_income,123975371.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,92.19017,2024.0,47479.84485,2024.0,4.61353,False,False
+KAZ,Kazakhstan,europe_central_asia,upper_middle_income,20592571.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,62.07253,2024.0,35973.96333,2024.0,8.31763,False,True
+KEN,Kenya,sub_saharan_africa,lower_middle_income,56432944.0,2024.0,77.0,2024.0,98.1,2024.0,67.1,2024.0,31.89378,2024.0,5841.59866,2024.0,25.75946,False,True
+KGZ,Kyrgyz Republic,europe_central_asia,lower_middle_income,7221868.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,34.722,2024.0,7210.5767,2024.0,18.76357,False,True
+KHM,Cambodia,east_asia_pacific,lower_middle_income,17638801.0,2024.0,99.2,2024.0,100.0,2024.0,98.6,2024.0,40.8727,2024.0,7011.58147,2024.0,10.21047,False,True
+KIR,Kiribati,east_asia_pacific,lower_middle_income,134518.0,2024.0,97.7,2024.0,97.0,2020.0,94.3,2024.0,62.46204,2024.0,3275.00187,,,False,True
+KNA,St. Kitts and Nevis,america,high_income,46843.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,31.79506,2024.0,30656.44101,,,False,False
+KOR,South Korea,east_asia_pacific,high_income,51751065.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,81.16825,2024.0,55070.93862,2024.0,3.05702,False,False
+KOS,Kosovo,europe_central_asia,upper_middle_income,1594353.0,1999.0,100.0,1999.0,100.0,1999.0,100.0,2024.0,50.32144,2024.0,15716.29256,2014.0,15.04681,False,True
+KWT,Kuwait,middle_east_north_africa,high_income,4897263.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,46664.21951,2024.0,9.03789,False,False
+LAO,Lao,east_asia_pacific,lower_middle_income,7769819.0,2024.0,96.5,2024.0,100.0,2024.0,94.2,2024.0,39.55522,2024.0,8600.32455,2024.0,5.51128,False,True
+LBN,Lebanon,middle_east_north_africa,lower_middle_income,5805962.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,90.7037,2024.0,10469.2211,2024.0,11.38124,False,True
+LBR,Liberia,sub_saharan_africa,low_income,5612817.0,2024.0,34.9,2024.0,55.5,2024.0,9.2,2024.0,55.5388,2024.0,1646.05861,,,False,True
+LBY,Libya,middle_east_north_africa,upper_middle_income,7381023.0,2024.0,77.4,2024.0,100.0,2012.0,0.8,2024.0,87.88541,2024.0,12583.83387,2024.0,20.15653,False,True
+LCA,St. Lucia,america,upper_middle_income,179744.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,29.09734,2024.0,24699.96947,,,False,True
+LIE,Liechtenstein,europe_central_asia,high_income,40450.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,14.65758,,,,,False,False
+LKA,Sri Lanka,south_asia,upper_middle_income,21916000.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,20.2997,2024.0,13793.06698,2024.0,9.38076,False,True
+LSO,Lesotho,sub_saharan_africa,lower_middle_income,2337423.0,2024.0,60.6,2024.0,85.2,2024.0,41.4,2024.0,43.67803,2024.0,2697.62738,,,False,True
+LTU,Lithuania,europe_central_asia,high_income,2888278.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,68.82858,2024.0,47462.00394,2024.0,10.1718,False,False
+LUX,Luxembourg,europe_central_asia,high_income,677012.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,94.84387,2024.0,128475.28354,2024.0,3.50109,False,False
+LVA,Latvia,europe_central_asia,high_income,1866124.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,68.48395,2024.0,37615.07625,2024.0,5.75858,False,False
+MAC,"Macao, China",east_asia_pacific,high_income,687000.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,111693.50283,,,False,False
+MAF,St. Martin (French part),america,high_income,26129.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,,,,,False,False
+MAR,Morocco,middle_east_north_africa,lower_middle_income,38081173.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,62.79981,2024.0,9162.74707,2024.0,18.06,False,True
+MCO,Monaco,europe_central_asia,high_income,38631.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,,,,,False,False
+MDA,Moldova,europe_central_asia,upper_middle_income,2402306.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,43.51647,2024.0,16393.86333,2024.0,9.77083,False,True
+MDG,Madagascar,sub_saharan_africa,low_income,31964956.0,2024.0,42.5,2024.0,75.9,2024.0,26.5,2024.0,32.43399,2024.0,1659.15031,2024.0,5.28958,False,True
+MDV,Maldives,south_asia,upper_middle_income,527799.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,41.99822,2024.0,23034.40984,,,False,True
+MEX,Mexico,america,upper_middle_income,130861007.0,2024.0,99.8,2024.0,99.9,2024.0,99.2,2024.0,79.75388,2024.0,21970.35204,2024.0,11.26754,False,True
+MHL,Marshall Islands,east_asia_pacific,upper_middle_income,37548.0,2024.0,97.2,2024.0,97.4,2024.0,96.3,2024.0,78.73257,2024.0,7236.86794,,,False,True
+MKD,North Macedonia,europe_central_asia,upper_middle_income,1824359.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,62.56454,2024.0,24203.18558,2024.0,15.72018,False,True
+MLI,Mali,sub_saharan_africa,low_income,24478595.0,2024.0,49.5,2024.0,88.6,2024.0,31.4,2024.0,31.60756,2024.0,2917.93246,,,False,True
+MLT,Malta,europe_central_asia,high_income,568847.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,95.65463,2024.0,62398.48924,2024.0,10.52632,False,False
+MMR,Myanmar,east_asia_pacific,lower_middle_income,54500091.0,2024.0,80.4,2024.0,95.3,2024.0,73.9,2024.0,30.44991,2024.0,5276.29434,2024.0,7.21041,False,True
+MNE,Montenegro,europe_central_asia,upper_middle_income,623525.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,65.54223,2024.0,28105.59277,2024.0,13.26014,False,True
+MNG,Mongolia,east_asia_pacific,upper_middle_income,3524788.0,2024.0,99.1,2024.0,99.4,2024.0,98.4,2024.0,70.9566,2024.0,16842.65059,2024.0,13.08653,False,True
+MNP,Northern Mariana Islands,east_asia_pacific,high_income,44278.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,92.07473,,,,,False,False
+MOZ,Mozambique,sub_saharan_africa,low_income,34631766.0,2024.0,36.9,2024.0,79.8,2024.0,12.3,2024.0,36.43323,2024.0,1500.70759,2024.0,14.40415,False,True
+MRT,Mauritania,sub_saharan_africa,lower_middle_income,5169395.0,2024.0,52.2,2024.0,94.2,2012.0,0.8,2024.0,60.60686,2024.0,6482.69017,,,False,True
+MUS,Mauritius,sub_saharan_africa,upper_middle_income,1245779.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,39.01621,2024.0,27844.89561,2024.0,5.64823,False,True
+MWI,Malawi,sub_saharan_africa,low_income,21655286.0,2024.0,15.6,2024.0,59.5,2024.0,6.4,2024.0,17.2685,2024.0,1634.2466,,,False,True
+MYS,Malaysia,east_asia_pacific,upper_middle_income,35557673.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,76.91703,2024.0,34116.23178,2024.0,6.89718,False,True
+NAM,Namibia,sub_saharan_africa,lower_middle_income,3030131.0,2024.0,59.3,2024.0,77.2,2024.0,41.1,2024.0,50.4088,2024.0,10276.36864,2024.0,17.79373,False,True
+NCL,New Caledonia,east_asia_pacific,high_income,292639.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,67.95147,,,,,False,False
+NER,Niger,sub_saharan_africa,low_income,27032412.0,2024.0,21.3,2024.0,69.1,2024.0,10.8,2024.0,18.04974,2024.0,1795.65267,2024.0,13.74374,False,True
+NGA,Nigeria,sub_saharan_africa,lower_middle_income,232679478.0,2024.0,62.5,2024.0,85.5,2024.0,23.5,2024.0,62.97557,2024.0,7994.03754,2024.0,14.14669,False,True
+NIC,Nicaragua,america,lower_middle_income,6916140.0,2024.0,88.7,2024.0,100.0,2024.0,72.2,2024.0,59.26284,2024.0,7661.0941,2024.0,26.63147,False,True
+NLD,Netherlands,europe_central_asia,high_income,17993485.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,95.63965,2024.0,70493.90512,2024.0,3.8032,False,False
+NLD_CURACAO,Curaçao,america,high_income,155967.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,91.43218,2024.0,28762.05816,2024.0,10.89613,False,False
+NOR,Norway,europe_central_asia,high_income,5572279.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,83.32937,2024.0,94803.67049,2024.0,4.93557,False,False
+NPL,Nepal,south_asia,lower_middle_income,29651054.0,2024.0,97.9,2024.0,99.7,2024.0,94.2,2024.0,66.77234,2024.0,5047.42449,2024.0,13.43759,False,True
+NRU,Nauru,east_asia_pacific,high_income,11947.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,11957.87855,,,False,False
+NZL,New Zealand,east_asia_pacific,high_income,5290000.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,83.93707,2024.0,48325.3651,2024.0,6.72717,False,False
+OMN,Oman,middle_east_north_africa,high_income,5281538.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,79.44403,2024.0,36721.08045,2024.0,11.93455,False,False
+PAK,Pakistan,south_asia,lower_middle_income,251269164.0,2024.0,95.7,2024.0,98.4,2024.0,94.0,2024.0,39.17344,2024.0,5502.07361,2024.0,15.15532,False,True
+PAN,Panama,america,high_income,4515577.0,2024.0,96.0,2024.0,98.0,2024.0,92.1,2024.0,65.99584,2024.0,36394.92354,2024.0,21.61129,False,False
+PER,Peru,america,upper_middle_income,34217848.0,2024.0,96.5,2024.0,99.0,2024.0,82.1,2024.0,85.19127,2024.0,15708.83294,2024.0,11.59308,False,True
+PHL,Philippines,east_asia_pacific,upper_middle_income,115843670.0,2024.0,94.8,2024.0,99.8,2024.0,88.5,2024.0,55.4521,2024.0,10378.17177,2024.0,9.82421,False,True
+PLW,Palau,east_asia_pacific,high_income,17695.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,79.2095,2024.0,18499.99219,,,False,False
+PNG,Papua New Guinea,east_asia_pacific,lower_middle_income,10576502.0,2024.0,43.3,2024.0,66.8,2024.0,39.0,2024.0,15.40618,2024.0,4292.71205,,,False,True
+POL,Poland,europe_central_asia,high_income,36559233.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,59.97055,2024.0,45153.04398,2024.0,5.00803,False,False
+PRK,North Korea,east_asia_pacific,low_income,26498823.0,2024.0,61.4,,,,,2024.0,63.85897,,,2024.0,15.48423,False,True
+PRT,Portugal,europe_central_asia,high_income,10694681.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,61.32819,2024.0,42228.15804,2024.0,9.66725,False,False
+PRY,Paraguay,america,upper_middle_income,6929153.0,2024.0,99.8,2024.0,99.9,2024.0,99.6,2024.0,69.86226,2024.0,16367.49402,2024.0,16.25978,False,True
+PSE,Palestine,middle_east_north_africa,lower_middle_income,5289152.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,87.1196,2024.0,4190.90911,,,False,True
+PYF,French Polynesia,east_asia_pacific,high_income,281807.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,61.7192,,,,,False,False
+QAT,Qatar,middle_east_north_africa,high_income,2857822.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,99.32199,2024.0,111314.25036,2024.0,5.68685,False,False
+ROU,Romania,europe_central_asia,high_income,19051804.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,52.16748,2024.0,40503.83233,2024.0,9.80778,False,False
+RUS,Russia,europe_central_asia,high_income,143669648.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,75.11191,2024.0,41891.17188,2024.0,8.01861,False,False
+RWA,Rwanda,sub_saharan_africa,low_income,14256567.0,2024.0,72.0,2024.0,88.0,2024.0,65.2,2024.0,29.88497,2024.0,3325.0077,2024.0,14.91228,False,True
+SAU,Saudi Arabia,middle_east_north_africa,high_income,35300280.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,84.4554,2024.0,63194.43325,2024.0,9.07183,False,False
+SDN,Sudan,sub_saharan_africa,low_income,50448963.0,2024.0,66.0,2024.0,87.9,2024.0,54.2,2024.0,34.8673,2024.0,1861.39795,2024.0,31.29403,False,True
+SEN,Senegal,sub_saharan_africa,lower_middle_income,18501984.0,2024.0,82.9,2024.0,95.7,2024.0,67.1,2024.0,55.23682,2024.0,4477.81737,2024.0,16.46685,False,True
+SGP,Singapore,east_asia_pacific,high_income,6036860.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,134548.76414,2024.0,0.21603,False,False
+SLB,Solomon Islands,east_asia_pacific,lower_middle_income,819198.0,2024.0,81.5,2024.0,82.3,2024.0,81.1,2024.0,30.66172,2024.0,2353.5496,,,False,True
+SLE,Sierra Leone,sub_saharan_africa,low_income,8642022.0,2024.0,39.2,2024.0,56.4,2024.0,24.9,2024.0,45.36268,2024.0,3098.7629,,,False,True
+SLV,El Salvador,america,upper_middle_income,6338193.0,2024.0,98.7,2024.0,99.4,2024.0,96.6,2024.0,75.06749,2024.0,11647.02345,2024.0,9.27301,False,True
+SMR,San Marino,europe_central_asia,high_income,33977.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,97.15606,2023.0,70951.79197,,,False,False
+SOM,Somalia,sub_saharan_africa,low_income,19009151.0,2024.0,54.4,2024.0,73.4,2024.0,24.4,2024.0,54.61765,2024.0,1409.33492,,,False,True
+SRB,Serbia,europe_central_asia,upper_middle_income,6586476.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,62.383,2024.0,26900.74153,2024.0,10.6274,False,True
+SSD,South Sudan,sub_saharan_africa,low_income,11943408.0,2024.0,5.4,2024.0,22.8,2024.0,0.7,2024.0,21.37682,,,2024.0,4.22323,False,True
+STP,Sao Tome and Principe,sub_saharan_africa,lower_middle_income,235536.0,2024.0,77.7,2024.0,78.9,2024.0,75.1,2024.0,68.87102,2024.0,5511.87785,,,False,True
+SUR,Suriname,america,upper_middle_income,634431.0,2024.0,99.0,2024.0,100.0,2024.0,97.1,2024.0,65.76419,2024.0,19179.10184,2024.0,11.59905,False,True
+SVK,Slovak Republic,europe_central_asia,high_income,5422069.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,53.19197,2024.0,40302.45143,2024.0,5.07567,False,False
+SVN,Slovenia,europe_central_asia,high_income,2127400.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,55.75777,2024.0,48658.02652,2024.0,5.09063,False,False
+SWE,Sweden,europe_central_asia,high_income,10569709.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,88.85597,2024.0,62558.40659,2024.0,5.46972,False,False
+SWZ,Eswatini,sub_saharan_africa,lower_middle_income,1242822.0,2024.0,89.3,2024.0,92.1,2024.0,88.3,2024.0,26.24985,2024.0,10386.21457,2024.0,31.33803,False,True
+SXM,Sint Maarten (Dutch part),america,high_income,43350.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,47303.19465,,,False,False
+SYC,Seychelles,sub_saharan_africa,high_income,121354.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,45.28986,2024.0,29288.01918,,,False,False
+SYR,Syria,middle_east_north_africa,low_income,24672760.0,2024.0,89.3,2024.0,100.0,2024.0,61.6,2024.0,72.07613,2022.0,4579.43974,2024.0,18.62937,False,True
+TCA,Turks and Caicos Islands,america,high_income,46535.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,94.16709,2024.0,33390.52671,,,False,False
+TCD,Chad,sub_saharan_africa,low_income,20299123.0,2024.0,13.4,2024.0,51.0,2024.0,100.0,2024.0,26.93153,2024.0,2430.73298,2024.0,25.43353,False,True
+TGO,Togo,sub_saharan_africa,lower_middle_income,8406558.0,2024.0,61.1,2024.0,96.0,2024.0,33.9,2024.0,43.81485,2024.0,3351.24993,2024.0,28.14371,False,True
+THA,Thailand,east_asia_pacific,upper_middle_income,71668011.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,61.86893,2024.0,21882.21425,2024.0,6.96893,False,True
+TJK,Tajikistan,europe_central_asia,lower_middle_income,10590927.0,2024.0,99.9,2024.0,99.9,2024.0,99.9,2024.0,26.17881,2024.0,4755.93297,2024.0,16.17693,False,True
+TKM,Turkmenistan,europe_central_asia,upper_middle_income,7494498.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,47.08753,2024.0,18470.74385,2024.0,10.66031,False,True
+TLS,Timor-Leste,east_asia_pacific,lower_middle_income,1400638.0,2024.0,94.3,2024.0,100.0,2024.0,92.1,2024.0,28.66411,2024.0,3890.95755,,,False,True
+TON,Tonga,east_asia_pacific,upper_middle_income,104175.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,21.15053,2024.0,7180.98743,,,False,True
+TTO,Trinidad and Tobago,america,high_income,1368333.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,53.96106,2024.0,31960.15689,2024.0,4.11226,False,False
+TUN,Tunisia,middle_east_north_africa,lower_middle_income,12277109.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,70.35854,2024.0,12774.91586,2024.0,20.98354,False,True
+TUR,Turkey,europe_central_asia,upper_middle_income,85518661.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,89.34431,2024.0,36154.49044,2024.0,7.92114,False,True
+TUV,Tuvalu,east_asia_pacific,upper_middle_income,9646.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,64.72548,2024.0,5592.18724,,,False,True
+TWN,Taiwan,east_asia_pacific,high_income,,,100.0,,,,,,,,,,,True,False
+TZA,Tanzania,sub_saharan_africa,lower_middle_income,68560157.0,2024.0,52.4,2024.0,85.2,2024.0,33.7,2024.0,36.16845,2024.0,3713.26294,2024.0,12.39059,False,True
+UGA,Uganda,sub_saharan_africa,low_income,50015092.0,2024.0,55.3,2024.0,78.3,2024.0,44.8,2024.0,31.27777,2024.0,2879.67009,2024.0,19.38392,False,True
+UKR,Ukraine,europe_central_asia,upper_middle_income,37860221.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,69.53156,2024.0,16371.44141,2024.0,10.05723,False,True
+URY,Uruguay,america,high_income,3386588.0,2024.0,100.0,2024.0,100.0,2024.0,99.3,2024.0,95.5982,2024.0,32149.48007,2024.0,8.49892,False,False
+USA,USA,america,high_income,340003797.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,80.12478,2024.0,75698.17734,2024.0,4.61362,False,False
+UZB,Uzbekistan,europe_central_asia,lower_middle_income,36361859.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,50.99867,2024.0,10997.17073,2024.0,2.73841,False,True
+VCT,St. Vincent and the Grenadines,america,upper_middle_income,100616.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,47.84871,2024.0,18714.19885,,,False,True
+VEN,Venezuela,america,lower_middle_income,28405543.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,89.28586,,,2024.0,18.33972,False,True
+VGB,British Virgin Islands,america,high_income,39471.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,56.50721,,,,,False,False
+VNM,Vietnam,east_asia_pacific,upper_middle_income,100987686.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,38.49007,2024.0,14396.42174,2024.0,6.66212,False,True
+VUT,Vanuatu,east_asia_pacific,lower_middle_income,327777.0,2024.0,65.5,2024.0,90.1,2024.0,58.5,2024.0,22.28669,2024.0,3837.03937,,,False,True
+WSM,Samoa,east_asia_pacific,upper_middle_income,218019.0,2024.0,100.0,2024.0,100.0,2024.0,100.0,2024.0,17.50291,2024.0,7687.23426,,,False,True
+YEM,Yemen,middle_east_north_africa,low_income,40583164.0,2024.0,86.3,2024.0,95.0,2024.0,81.3,2024.0,36.80775,,,2024.0,27.62968,False,True
+ZAF,South Africa,sub_saharan_africa,upper_middle_income,64007187.0,2024.0,90.2,2024.0,92.4,2024.0,86.3,2024.0,63.6918,2024.0,13597.65385,2024.0,9.8329,False,True
+ZMB,Zambia,sub_saharan_africa,lower_middle_income,21314956.0,2024.0,53.6,2024.0,80.3,2024.0,31.3,2024.0,45.47038,2024.0,3708.06904,2024.0,19.16233,False,True
+ZWE,Zimbabwe,sub_saharan_africa,lower_middle_income,16634373.0,2024.0,62.0,2024.0,85.1,2024.0,46.6,2024.0,39.89337,2024.0,5211.89756,2024.0,20.73852,False,True

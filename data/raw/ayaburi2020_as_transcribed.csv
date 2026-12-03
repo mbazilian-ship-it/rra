@@ -1,0 +1,179 @@
+country,iso3,saidi_h,saifi_n,access_pct_as_used,es_proxy
+Afghanistan,AFG,615.0,250.0,98.7,False
+Albania,ALB,87.2,45.9,100.0,False
+Algeria,DZA,5.2,9.5,100.0,False
+Angola,AGO,5.2,2.3,43.3,False
+Antigua and Barbuda,ATG,6.5,10.5,100.0,False
+Argentina,ARG,4.5,16.2,100.0,False
+Armenia,ARM,3.8,3.3,100.0,False
+Australia,AUS,1.3,0.7,100.0,False
+Austria,AUT,0.7,0.7,100.0,False
+Azerbaijan,AZE,1.0,1.7,100.0,False
+"Bahamas, The",BHS,6.9,8.5,100.0,False
+Bahrain,BHR,0.7,0.4,100.0,False
+Bangladesh,BGD,774.0,14.4,85.2,True
+Barbados,BRB,5.0,5.7,100.0,False
+Belarus,BLR,0.3,0.3,100.0,False
+Belgium,BEL,0.4,0.4,100.0,False
+Belize,BLZ,43.7,19.8,99.5,False
+Benin,BEN,44.4,336.0,41.5,True
+Bhutan,BTN,11.0,6.1,100.0,False
+Bolivia,BOL,6.5,7.3,95.6,False
+Bosnia and Herzegovina,BIH,2.3,0.6,100.0,False
+Botswana,BWA,32.4,49.2,64.9,True
+Brazil,BRA,12.6,5.9,100.0,False
+Brunei Darussalam,BRN,0.5,0.4,100.0,False
+Bulgaria,BGR,5.0,4.1,100.0,False
+Burkina Faso,BFA,39.6,117.6,14.4,True
+Burundi,BDI,660.0,330.0,11.0,False
+Cabo Verde,CPV,24.4,30.0,93.6,False
+Cambodia,KHM,22.8,18.7,91.6,False
+Cameroon,CMR,104.4,91.2,62.7,True
+Canada,CAN,0.9,1.3,100.0,False
+Central African Republic,CAF,97.2,348.0,32.4,True
+Chad,TCD,102.0,54.0,11.8,True
+Chile,CHL,3.4,1.34,100.0,False
+China,CHN,1.4,0.3,100.0,False
+Colombia,COL,6.3,5.8,99.9,False
+Comoros,COM,67.2,147.6,81.9,True
+"Congo, Dem. Rep.",COD,67.2,147.6,19.0,True
+"Congo, Rep.",COG,412.0,258.0,68.5,True
+Costa Rica,CRI,0.0,0.0,100.0,False
+Cote d'Ivoire,CIV,15.0,19.0,67.0,False
+Croatia,HRV,5.0,1.7,100.0,False
+Cyprus,CYP,0.5,0.2,100.0,False
+Czech Republic,CZE,0.5,0.3,100.0,False
+Denmark,DNK,0.5,0.5,100.0,False
+Djibouti,DJI,19.2,19.2,60.4,True
+Dominica,DMA,0.8,0.5,100.0,False
+Dominican Republic,DOM,7.9,11.2,100.0,False
+Ecuador,ECU,2.1,3.0,100.0,False
+"Egypt, Arab Rep.",EGY,2.7,2.8,100.0,False
+El Salvador,SLV,14.5,7.5,100.0,False
+Eritrea,ERI,900.0,24.0,49.6,True
+Estonia,EST,0.9,0.4,100.0,False
+Eswatini,SWZ,69.0,24.4,76.5,False
+Ethiopia,ETH,69.6,98.4,45.0,True
+Fiji,FJI,6.9,5.0,99.6,False
+Finland,FIN,0.0,0.1,100.0,False
+France,FRA,0.2,0.2,100.0,False
+Gabon,GAB,58.2,45.0,93.0,True
+"Gambia, The",GMB,69.6,253.2,60.3,True
+Georgia,GEO,11.4,7.4,100.0,False
+Germany,DEU,0.2,0.2,100.0,False
+Ghana,GHA,129.8,59.8,82.4,False
+Greece,GRC,2.2,1.4,100.0,False
+Grenada,GRD,5.1,7.0,95.3,False
+Guatemala,GTM,3.6,2.5,94.7,False
+Guinea,GIN,38.4,54.0,44.0,True
+Guinea-Bissau,GNB,215.0,748.8,28.7,True
+Guyana,GUY,100.0,97.0,91.8,False
+Honduras,HND,50.0,38.9,91.9,False
+"Hong Kong, China",HKG,0.4,0.2,100.0,False
+Hungary,HUN,2.9,1.3,100.0,False
+Iceland,ISL,0.6,0.7,100.0,False
+India,IND,18.9,6.4,95.2,False
+Indonesia,IDN,4.5,2.9,98.5,False
+"Iran, Islamic Rep.",IRN,5.2,4.8,100.0,False
+Iraq,IRQ,2352.0,1008.0,99.9,False
+Ireland,IRL,0.3,0.2,100.0,False
+Israel,ISR,1.7,1.9,100.0,False
+Italy,ITA,0.5,1.5,100.0,False
+Jamaica,JAM,46.2,19.5,98.9,False
+Japan,JPN,0.1,0.1,100.0,False
+Jordan,JOR,2.2,1.5,99.9,False
+Kazakhstan,KAZ,0.8,1.0,100.0,False
+Kenya,KEN,80.9,17.0,75.0,False
+"Korea, Rep.",KOR,0.1,0.1,100.0,False
+Kosovo,XKX,24.2,11.9,100.0,False
+Kuwait,KWT,0.1,0.7,100.0,False
+Lao PDR,LAO,8.7,7.2,97.9,False
+Latvia,LVA,1.1,0.6,100.0,False
+Lebanon,LBN,48.0,7.2,100.0,True
+Lesotho,LSO,79.2,26.4,47.0,True
+Liberia,LBR,85.3,24.7,25.9,False
+Libya,LBY,1715.5,547.0,67.0,False
+Lithuania,LTU,0.5,0.4,100.0,False
+Luxembourg,LUX,0.3,0.2,100.0,False
+Madagascar,MDG,22.8,80.4,25.9,True
+Malawi,MWI,51.6,80.4,18.0,True
+Malaysia,MYS,0.5,0.6,100.0,False
+Maldives,MDV,353.1,78.0,100.0,False
+Mali,MLI,168.0,62.5,50.9,False
+Malta,MLT,2.0,1.9,100.0,False
+Marshall Islands,MHL,120.0,48.0,96.4,False
+Mauritania,MRT,31.2,63.6,44.5,True
+Mauritius,MUS,1.6,0.5,97.5,False
+Mexico,MEX,0.7,0.9,100.0,False
+Moldova,MDA,1.2,1.3,100.0,False
+Mongolia,MNG,81.0,10.0,98.1,False
+Montenegro,MNE,27.1,20.0,100.0,False
+Morocco,MAR,0.6,2.3,100.0,False
+Mozambique,MOZ,80.0,30.0,31.1,True
+Myanmar,MMR,22.0,21.3,66.3,False
+Namibia,NAM,0.8,0.2,53.9,False
+Nepal,NPL,43.2,104.4,93.9,True
+Netherlands,NLD,0.6,0.3,100.0,False
+New Zealand,NZL,2.0,1.1,100.0,False
+Nicaragua,NIC,73.7,39.6,88.1,False
+Niger,NER,365.0,243.3,17.6,False
+Nigeria,NGA,139.2,393.6,56.5,True
+North Macedonia,MKD,5.6,12.5,100.0,False
+Norway,NOR,0.8,1.1,100.0,False
+Oman,OMN,2.8,1.4,100.0,False
+Pakistan,PAK,861.7,387.2,71.1,True
+Palau,PLW,482.3,28.0,100.0,False
+Panama,PAN,0.9,0.9,100.0,False
+Papua New Guinea,PNG,136.0,88.0,59.0,False
+Paraguay,PRY,41.0,32.8,100.0,False
+Peru,PER,8.9,2.3,95.2,False
+Philippines,PHL,4.6,4.0,94.9,False
+Poland,POL,1.2,1.0,100.0,False
+Portugal,PRT,0.6,0.8,100.0,False
+Puerto Rico,PRI,8.0,4.4,100.0,False
+Qatar,QAT,0.4,0.2,100.0,False
+Romania,ROU,2.6,2.7,100.0,False
+Russian Federation,RUS,0.3,0.1,100.0,False
+Rwanda,RWA,14.0,21.1,34.7,True
+Samoa,WSM,25.3,20.0,100.0,False
+San Marino,SMR,0.3,1.5,100.0,False
+Saudi Arabia,SAU,1.9,1.2,100.0,False
+Senegal,SEN,95.4,50.4,67.0,False
+Serbia,SRB,4.0,3.5,100.0,False
+Seychelles,SYC,0.4,0.1,100.0,False
+Sierra Leone,SLE,62.1,24.8,26.1,True
+Singapore,SGP,0.0,0.0,100.0,False
+Slovak Republic,SVK,0.8,0.5,100.0,False
+Slovenia,SVN,0.5,0.2,100.0,False
+Solomon Islands,SLB,6.6,3.9,66.7,False
+South Africa,ZAF,44.0,6.5,91.2,True
+South Sudan,SSD,1000.0,800.0,28.2,True
+Spain,ESP,0.7,0.9,100.0,False
+Sri Lanka,LKA,2.8,2.7,99.6,False
+St. Lucia,LCA,0.4,0.4,99.5,False
+Sudan,SDN,58.6,14.4,59.8,False
+Suriname,SUR,33.6,33.6,97.4,True
+Sweden,SWE,0.6,0.5,100.0,False
+Switzerland,CHE,0.2,0.2,100.0,False
+Tajikistan,TJK,33.6,15.6,99.3,True
+Tanzania,TZA,60.4,61.9,35.6,False
+Thailand,THA,0.5,1.0,100.0,False
+Togo,TGO,89.0,39.0,51.3,True
+Tonga,TON,18.8,14.7,98.9,False
+Trinidad and Tobago,TTO,6.7,4.7,100.0,False
+Tunisia,TUN,3.1,2.5,99.8,False
+Turkey,TUR,20.0,11.3,100.0,False
+Uganda,UGA,50.2,27.8,42.7,False
+Ukraine,UKR,3.9,2.1,100.0,False
+United Arab Emirates,ARE,0.3,0.3,100.0,False
+United Kingdom,GBR,0.3,0.2,100.0,False
+United States,USA,0.9,0.4,100.0,False
+Uruguay,URY,5.6,3.0,100.0,False
+Uzbekistan,UZB,0.2,0.1,100.0,False
+Vanuatu,VUT,6.0,6.2,61.9,False
+"Venezuela, RB",VEN,25.2,31.2,100.0,True
+Vietnam,VNM,21.4,10.8,100.0,False
+West Bank and Gaza,PSE,8.4,12.1,100.0,False
+"Yemen, Rep.",YEM,54.0,465.6,62.0,True
+Zambia,ZMB,176.0,17.9,39.8,False
+Zimbabwe,ZWE,243.6,21.7,41.0,False
