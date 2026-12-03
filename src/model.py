@@ -104,7 +104,7 @@ def build_model(c, X, regions, ridx, o, sources, covariates, likelihood="student
     return m
 
 
-def fit(countries, obs, draws=2000, tune=1500, chains=4, seed=20261202, progressbar=True,
+def fit(countries, obs, draws=3000, tune=3000, chains=4, seed=20261202, progressbar=True,
         sources=None, covariates=None, likelihood="studentt"):
     c, X, regions, ridx, o, sources, covariates = prepare(countries, obs, sources, covariates)
     m = build_model(c, X, regions, ridx, o, sources, covariates, likelihood)
@@ -114,29 +114,42 @@ def fit(countries, obs, draws=2000, tune=1500, chains=4, seed=20261202, progress
     return c, o, idata
 
 
+def summarize(idata):
+    """Parameter summary that works with both older (hdi_prob) and newer (ci_prob) ArviZ versions."""
+    names = ["alpha", "beta", "sd_region", "tau", "a", "b", "sigma", "omega"]
+    try:
+        return az.summary(idata, var_names=names, ci_prob=0.9)
+    except TypeError:
+        return az.summary(idata, var_names=names, hdi_prob=0.9)
+
+
 def main():
     OUTD.mkdir(exist_ok=True)
     countries = pd.read_csv(PROC / "countries.csv")
     obs = pd.read_csv(PROC / "observations.csv")
     c, o, idata = fit(countries, obs)
-    try:
-        idata.to_netcdf(OUTD / "idata.nc")
-    except Exception as e:  # netCDF backend missing; the draws below are what later steps use
-        print("Could not save idata.nc:", e)
-    summ = az.summary(idata, var_names=["alpha", "beta", "sd_region", "tau", "a", "b", "sigma", "omega"],
-                      ci_prob=0.9)
-    summ.to_csv(OUTD / "parameter_summary.csv")
-    print(summ.round(3).to_string())
+    # Save what the later steps need first, so a problem in the summary step cannot lose the results.
     th = idata.posterior["theta"].stack(s=("chain", "draw")).to_numpy()  # country x draws
     np.save(OUTD / "theta_draws.npy", th)
+    c[["iso3"]].to_csv(OUTD / "theta_draws_index.csv", index=False)
     # Loading and offset of the firm outage-hours proxy, used to translate a threshold on what firms
     # experience into the utility-reported scale.
     post = idata.posterior
     np.save(OUTD / "es_proxy_ab.npy", np.vstack([
         post["a"].sel(source="es_saidi_proxy").stack(s=("chain", "draw")).to_numpy(),
         post["b"].sel(source="es_saidi_proxy").stack(s=("chain", "draw")).to_numpy()]))
-    c[["iso3"]].to_csv(OUTD / "theta_draws_index.csv", index=False)
-    print("max r_hat(theta):", float(az.rhat(idata, var_names=["theta"])["theta"].max()))
+    try:
+        idata.to_netcdf(OUTD / "idata.nc")
+    except Exception as e:  # netCDF backend missing; the files above are what later steps use
+        print("Could not save idata.nc:", e)
+    summ = summarize(idata)
+    summ.to_csv(OUTD / "parameter_summary.csv")
+    print(summ.round(3).to_string())
+    rh = az.rhat(idata)
+    worst = max(((float(rh[v].max()), v) for v in rh.data_vars), key=lambda x: x[0])
+    print(f"max r_hat(theta): {float(rh['theta'].max()):.4f}   largest r_hat of any parameter: {worst[0]:.4f} ({worst[1]})")
+    print("Values of 1.01 or below mean the chains agree. Slightly above 1.01 on a background parameter is a"
+          " warning, not a failure; country estimates are what matter (theta).")
 
 
 if __name__ == "__main__":
